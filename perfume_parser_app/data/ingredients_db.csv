@@ -1,0 +1,47 @@
+name,is_natural,substitutes,synonyms,provenance,source
+Alpha-isomethyl ionone,False,orris butter;violet note,alpha-isomethyl ionone;AIMI,,internal
+Ambrette seed oil,True,ambrette seed oil,ambrette seed oil;hibiscus seed oil,,
+Ambroxan,False,sandalwood oil;ambrette seed oil,ambroxan,,
+Anisaldehyde,False,anise;licorice,anisaldehyde,,internal
+Anisyl alcohol,False,anisic;floral,anisyl alcohol,,internal
+Benzyl acetate,False,benzyl alcohol;jasmine absolute,benzyl ethanoate,,
+Benzyl alcohol,False,benzyl acetate;jasmine absolute,benzyl alcohol,,
+Cashmeran,False,cedarwood oil;civet-like note,cashmeran,,
+Cedarwood oil,True,cedarwood oil,cedarwood oil,,
+Cinnamal,False,cinnamon oil;cinnamaldehyde,cinnamal;cinnamaldehyde,,internal
+Cinnamyl alcohol,False,cinnamon;floral,cinnamyl alcohol,,internal
+Citral,True,lemongrass oil;litsea cubeba,geranial;citral,,
+Citronellol,True,rose oil;geranium oil,citronellol,,
+Citronellyl acetate,False,geranium oil;rose oil,citronellyl acetate,,
+Coumarin,False,tonka bean;lavender absolute,coumarin,,
+Dihydromyrcenol,False,fresh citrus;aldehydic,dihydromyrcenol;dhmyrcenol,,internal
+Ethyl vanillin,False,vanilla absolute;tonka bean,ethyl vanillin,,
+Eugenol,False,clove oil;cinnamon leaf oil,eugenol;4-allyl-2-methoxyphenol,,
+Galaxolide,False,ambrette seed oil,galaxolide,,
+Geraniol,True,rose oil;palmarosa oil,"geraniol;trans-3,7-dimethylocta-2,6-dien-1-ol",,
+Hedione,False,jasmine absolute;methyl jasmonate,hedione;methyl dihydrojasmonate,,
+Hydroxycitronellal,False,citrus aldehyde;rose substitute,hydroxycitronellal;7-hydroxycitronellal,,internal
+Hydroxyisohexyl 3-cyclohexene carboxaldehyde,False,HICC;floral aldehyde,hicc;hydroxyisohexyl 3 cyclohexene carboxaldehyde,,internal
+Ionone,False,orris butter;orris concrete,ionone,,
+Iso E Super,False,sandalwood oil;cedarwood oil,iso-e-super,,
+Isoamyl acetate,False,banana oil;pear note,isoamyl acetate,,
+Isoeugenol,False,orris butter;orris concrete,isoeugenol,,
+Lactones (gamma),False,tonka bean;coconut notes,gamma lactone;gamma-decalactone,,
+Lilial,False,floral aldehyde,lilial;lyral,,internal
+Limonene,True,orange oil;lemon oil,dipentene;limonene,,
+Linalool,True,lavender oil;bergamot oil,linalyl alcohol;3-7-dimethyl-1-6-octadien-3-ol,,
+Linalyl acetate,True,bergamot oil;neroli oil,linalyl acetate ester,,
+Linalyl butyrate,False,fruity floral,linalyl butyrate,,internal
+Linalyl propionate,False,bergamot oil;lavender oil,linalyl propionate,,internal
+Methyl anthranilate,False,grape;fruit,methyl anthranilate,,internal
+Methyl cedryl ketone,False,cedar-like;woody,methyl cedryl ketone,,internal
+Methyl ionone,False,orris butter;orris concrete,methyl ionone,,
+Musk ketone,False,ambrette seed oil,musk ketone,,
+Nerol,True,neroli;palmarosa oil,nerol,,
+Oakmoss absolute,True,oakmoss substitutes;tree moss,oakmoss;evernia prunastri,,
+Patchouli oil,True,patchouli oil,patchouli,,
+Sandalore,False,sandalwood oil;cedarwood oil,sandalore,,
+Sandalwood oil,True,sandalwood oil (natural),sandalwood oil;santalum album,,
+Synthetic musk,False,ambrette seed oil,synthetic musk;muscone,,
+Vanillin,False,vanilla absolute;tonka bean,vanillin;4-hydroxy-3-methoxybenzaldehyde,,
+Vetiver oil,True,vetiver oil,vetiver,,

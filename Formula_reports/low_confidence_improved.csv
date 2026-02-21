@@ -1,0 +1,1843 @@
+ingredient,cleaned,original_matched,original_confidence,new_matched,new_confidence,status
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+DPG,dpg,Limonene,33,Limonene,33,no_change
+Bergamote Oil,bergamote oil,Vetiver oil,58,Vetiver oil,58,no_change
+Orange Oil Brazil,orange oil brazil,Ambrette seed oil,47,Ambrette seed oil,47,no_change
+Geranium OIl Egypt,geranium oil egypt,Geraniol,61,Geraniol,61,no_change
+Isobutyl Quinoline,isobutyl quinoline,Ethyl vanillin,50,Ethyl vanillin,50,no_change
+Orange Crystals,orange crystals,Cashmeran,50,Cashmeran,50,no_change
+Myrrh Oil,myrrh oil,Dihydromyrcenol,52,Dihydromyrcenol,52,no_change
+Labdanum Absolute,labdanum absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Madranol,madranol,Geraniol,62,Geraniol,62,no_change
+Clary Sage Oil,clary sage oil,Ambrette seed oil,58,Ambrette seed oil,58,no_change
+Dimetol 1%,dimetol %,Dihydromyrcenol,52,Dihydromyrcenol,58,improved
+Cinnamon Leafs Oil,cinnamon leafs oil,Cinnamal,61,Cinnamal,61,no_change
+PEA,pea,Citral,36,Citral,36,no_change
+Birch Tar Rectified Oil 1%,birch tar rectified oil %,Ambrette seed oil,52,Ambrette seed oil,55,improved
+Cis-3 Hexenol 1%,cis- hexenol %,Isoeugenol,56,Isoeugenol,66,improved
+Caryophyllene,caryophyllene,Cashmeran,45,Cashmeran,45,no_change
+Cardamom OIl Guatemalz 10%,cardamom oil guatemalz %,Lactones (gamma),42,Lactones (gamma),46,improved
+Labdamate,labdamate,Lactones (gamma),45,Lactones (gamma),45,no_change
+Lavandin Grosso Oil,lavandin grosso oil,Geraniol,51,Geraniol,51,no_change
+Veramoss,veramoss,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Rose Oxide Laveo,rose oxide laveo,Ambrette seed oil,48,Ambrette seed oil,48,no_change
+Acetophenone,acetophenone,Ionone,55,Ionone,55,no_change
+P-Cresol,p-cresol,Citronellol,52,Citronellol,52,no_change
+Guaiacol,guaiacol,Citral,62,Citral,62,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Bergamot Oil Italy,bergamot oil italy,Linalyl butyrate,58,Linalyl butyrate,58,no_change
+Cardamom Oil Guatemala,cardamom oil guatemala,Lactones (gamma),46,Lactones (gamma),46,no_change
+Cypriol Oil,cypriol oil,Cedarwood oil,58,Cedarwood oil,58,no_change
+Ginger CO2 Oil,ginger co2 oil,Vetiver oil,56,Vetiver oil,56,no_change
+Lemongrass Oil,lemongrass oil,Vetiver oil,48,Vetiver oil,48,no_change
+Orange Oil Brazil,orange oil brazil,Ambrette seed oil,47,Ambrette seed oil,47,no_change
+Pink Pepper Oil,pink pepper oil,Vetiver oil,53,Vetiver oil,53,no_change
+Rose Turkish Absolute,rose turkish absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Neryl Acetate 10% DPG,neryl acetate % dpg,Benzyl acetate,66,Benzyl acetate,70,improved
+Aldehyde C-10 10% DPG,aldehyde c- % dpg,Anisaldehyde,55,Anisaldehyde,61,improved
+Ambrettolide HC,ambrettolide hc,Ambrette seed oil,62,Ambrette seed oil,62,no_change
+Musk T 10% DPG,musk t % dpg,Musk ketone,53,Musk ketone,57,improved
+Caryophyllene Rectified,caryophyllene rectified,Methyl cedryl ketone,46,Methyl cedryl ketone,46,no_change
+Blackcurrant Absolute 10% DEP,blackcurrant absolute % dep,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Alpha Damascone,alpha damascone,Lactones (gamma),57,Lactones (gamma),57,no_change
+Javanol,javanol,Geraniol,53,Geraniol,53,no_change
+Ethyl Maltol 10% DPG,ethyl maltol % dpg,Ethyl vanillin,54,Ethyl vanillin,60,improved
+IPM,ipm,Alpha-isomethyl ionone,57,Alpha-isomethyl ionone,57,no_change
+Rose Oxide L 10% DPG,rose oxide l % dpg,Linalool,42,Galaxolide,46,improved
+Benzoin Resinoid Siam 50% DEP,benzoin resinoid siam % dep,Benzyl acetate,40,Benzyl acetate,43,improved
+Gamma Terpinene,gamma terpinene,Lactones (gamma),64,Lactones (gamma),64,no_change
+Alpha Terpineol 10% DPG,alpha terpineol % dpg,Alpha-isomethyl ionone,50,Alpha-isomethyl ionone,53,improved
+Triplal,triplal,Citral,61,Citral,61,no_change
+Veloutone 10% DPG,veloutone % dpg,Lactones (gamma),48,Limonene,54,improved
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Rose AE Base,rose ae base,Iso E Super,52,Iso E Super,52,no_change
+Gamma Methylionone,gamma methylionone,Lactones (gamma),64,Lactones (gamma),64,no_change
+Jasmonal H,jasmonal h,Hedione,54,Hedione,54,no_change
+Rhodinol,rhodinol,Hedione,53,Hedione,53,no_change
+Cis-3-Hexenyl Salicylate,cis--hexenyl salicylate,Benzyl acetate,45,Benzyl acetate,47,improved
+DEP,dep,Hedione,40,Hedione,40,no_change
+Jasmin 231,jasmin,Alpha-isomethyl ionone,42,Alpha-isomethyl ionone,60,improved
+Tonka Beans Absolute 10% DEP,tonka beans absolute % dep,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Isobornylcyclohexanol,isobornylcyclohexanol,Isoeugenol,45,Isoeugenol,45,no_change
+Geranium Egypt,geranium egypt,Citral,54,Citral,54,no_change
+Helional,helional,Hedione,66,Hedione,66,no_change
+Jasmin Absolute Type Base,jasmin absolute base,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Ylang Extra,ylang extra,Benzyl acetate,48,Benzyl acetate,48,no_change
+Oxyphenylon 10% DEP,oxyphenylon % dep,Eugenol,48,Eugenol,47,no_change
+Cistus Oil 1% DEP,cistus oil % dep,Ambrette seed oil,60,Ambrette seed oil,64,improved
+Civet Firmenich 10% DEP,civet firmenich % dep,Linalool,40,Benzyl acetate,42,improved
+C11 Aldehyde 10% DEP,c11 aldehyde % dep,Anisaldehyde,51,Anisaldehyde,57,improved
+C14 Aldehyde 10% DEP,c14 aldehyde % dep,Anisaldehyde,51,Anisaldehyde,57,improved
+Isobutylquinoline 10% DEP,isobutylquinoline % dep,Linalool,42,Ethyl vanillin,45,improved
+Clove Oil,clove oil,Vetiver oil,60,Vetiver oil,60,no_change
+Animalis,animalis,Alpha-isomethyl ionone,66,Alpha-isomethyl ionone,66,no_change
+Clary Sage Absolute,clary sage absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Calone 1% DEP,calone % dep,Limonene,50,Limonene,55,improved
+Hyssop Oil,hyssop oil,Patchouli oil,52,Patchouli oil,52,no_change
+Wine Lees Oil 1% DEP,wine lees oil % dep,Vetiver oil,46,Vetiver oil,50,improved
+Tagetes Oil,tagetes oil,Ambrette seed oil,64,Ambrette seed oil,64,no_change
+Immortelle Absolute 1% DEP,immortelle absolute % dep,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Adoxal 10% DEP,adoxal % dep,Sandalore,45,Sandalore,52,improved
+Dynamone,dynamone,Ionone,57,Ionone,57,no_change
+Rosacetol,rosacetol,Dihydromyrcenol,52,Dihydromyrcenol,52,no_change
+Evernyl,evernyl,Eugenol,57,Eugenol,57,no_change
+Coriander OIl,coriander oil,Vetiver oil,58,Vetiver oil,58,no_change
+C12 L Aldehyde 10% DEP,c12 l aldehyde % dep,Linalool,48,Anisaldehyde,53,improved
+Hexalon,hexalon,Hedione,57,Hedione,57,no_change
+Timberol 10% DEP,timberol % dep,Linalool,46,Vetiver oil,52,improved
+Grisambrol,grisambrol,Ambroxan,55,Ambroxan,55,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Polysantol,polysantol,Lilial,53,Lilial,53,no_change
+Heliotropin 50% ,heliotropin %,Hedione,47,Hedione,55,improved
+Velvione,velvione,Hedione,66,Hedione,66,no_change
+Benzoin Siam Resin,benzoin siam resin,Benzyl acetate,47,Benzyl acetate,47,no_change
+Mimosa Absolute 50% DEP,mimosa absolute % dep,Oakmoss absolute,66,Oakmoss absolute,68,improved
+Sweet Orange Oil Brazil,sweet orange oil brazil,Ambrette seed oil,55,Ambrette seed oil,55,no_change
+Furaneol 15%,furaneol %,Geraniol,52,Geraniol,62,improved
+Okoumal,okoumal,Coumarin,53,Coumarin,53,no_change
+Ethyl Maltol,ethyl maltol,Ethyl vanillin,69,Ethyl vanillin,69,no_change
+Diethyl Phthalate,diethyl phthalate,Benzyl acetate,60,Benzyl acetate,60,no_change
+Labdanum Absolute 50% DEP,labdanum absolute % dep,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Lavandin Grosso Oil,lavandin grosso oil,Geraniol,51,Geraniol,51,no_change
+Acetyl Methyl Carbinol,acetyl methyl carbinol,Methyl ionone,63,Methyl ionone,63,no_change
+Beeswax Absolute,beeswax absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Eucalyptus Oil,eucalyptus oil,Patchouli oil,51,Patchouli oil,51,no_change
+Camphor,camphor,Cashmeran,50,Cashmeran,50,no_change
+Phenylacetic Acid,phenylacetic acid,Benzyl acetate,45,Benzyl acetate,45,no_change
+Geranyl Acetate 10% DPG,geranyl acetate % dpg,Benzyl acetate,66,Benzyl acetate,72,improved
+Ginger Oil,ginger oil,Nerol,66,Nerol,66,no_change
+Ethyl Phenylacetate,ethyl phenylacetate,Ethyl vanillin,52,Ethyl vanillin,52,no_change
+2-Methyl-2-Pentenoic Acid,-methyl--pentenoic acid,Methyl ionone,63,Methyl cedryl ketone,63,no_change
+Caraway Oil 10% DEP,caraway oil % dep,Cedarwood oil,58,Cedarwood oil,64,improved
+Phenethyl Alcohol 10% DPG,phenethyl alcohol % dpg,Anisyl alcohol,66,Benzyl alcohol,68,improved
+Borneol Crystals,borneol crystals,Cinnamyl alcohol,43,Cinnamyl alcohol,43,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Propylene Glycol,propylene glycol,Linalyl propionate,58,Linalyl propionate,58,no_change
+Hexanol C-06 10% DPG,hexanol c- % dpg,Geraniol,44,Geraniol,57,improved
+Benzaldehyde 50% DPG,benzaldehyde % dpg,Anisaldehyde,58,Anisaldehyde,64,improved
+Hexyl Isobutyrate 10% DPG,hexyl isobutyrate % dpg,Linalool,42,Iso E Super,43,improved
+Aldehyde C-06 10% DPG,aldehyde c- % dpg,Anisaldehyde,50,Anisaldehyde,61,improved
+Evernyl,evernyl,Eugenol,57,Eugenol,57,no_change
+Cis-3-Hexenol 10% DPG,cis--hexenol % dpg,Isoeugenol,46,Isoeugenol,56,improved
+Alpha Terpineol,alpha terpineol,Alpha-isomethyl ionone,59,Alpha-isomethyl ionone,59,no_change
+Octyl Acetate 10% DPG,octyl acetate % dpg,Benzyl acetate,66,Isoamyl acetate,68,improved
+Octenol-3,octenol-,Dihydromyrcenol,52,Dihydromyrcenol,58,improved
+Alpha Pinene,alpha pinene,Limonene,60,Limonene,60,no_change
+Beta Pinene,beta pinene,Limonene,52,Limonene,52,no_change
+Zingerone,zingerone,Ionone,66,Ionone,66,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Tonalide Granolide,tonalide granolide,Galaxolide,57,Galaxolide,57,no_change
+Amyl Salicylate,amyl salicylate,Lactones (gamma),50,Lactones (gamma),50,no_change
+Vertofix Coeur,vertofix coeur,Vetiver oil,48,Vetiver oil,48,no_change
+Ethylene Brassylate,ethylene brassylate,Methyl anthranilate,63,Methyl anthranilate,63,no_change
+Cedramber IFF,cedramber iff,Cedarwood oil,53,Cedarwood oil,53,no_change
+Bergamot Oil Brazil,bergamot oil brazil,Vetiver oil,46,Vetiver oil,46,no_change
+Bacdanol IFF,bacdanol iff,Cedarwood oil,48,Cedarwood oil,48,no_change
+Florosa Quest,florosa quest,Oakmoss absolute,40,Oakmoss absolute,40,no_change
+Lime Oil Distilled,lime oil,Vetiver oil,48,Vetiver oil,63,improved
+Lemon Oil Sicily,lemon oil sicily,Linalool,51,Linalool,51,no_change
+Cassis Base 345B Firmenich,cassis base 345b firmenich,Cashmeran,34,Cashmeran,34,no_change
+Clary Sage Oil Dalmatian,clary sage oil dalmatian,Ambrette seed oil,48,Ambrette seed oil,48,no_change
+Ylang Ylang Oil II,ylang ylang oil ii,Ambrette seed oil,48,Ambrette seed oil,48,no_change
+Ambrettolide,ambrettolide,Ambrette seed oil,68,Ambrette seed oil,68,no_change
+Isobutyl Quinoline,isobutyl quinoline,Ethyl vanillin,50,Ethyl vanillin,50,no_change
+Labdanum Cistus Resinoid,labdanum cistus resinoid,Ambrette seed oil,43,Ambrette seed oil,43,no_change
+Damascenone Firmenich,damascenone firmenich,Alpha-isomethyl ionone,51,Alpha-isomethyl ionone,51,no_change
+Canthoxal IFF,canthoxal iff,Patchouli oil,54,Patchouli oil,54,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Florol,florol,Linalool,57,Linalool,57,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Helional,helional,Hedione,66,Hedione,66,no_change
+Magnolan,magnolan,Eugenol,53,Eugenol,53,no_change
+Isoraldeine 95,isoraldeine,Anisaldehyde,53,Anisaldehyde,60,improved
+Cyclamen Aldehyde,cyclamen aldehyde,Anisaldehyde,55,Anisaldehyde,55,no_change
+Muscenone Delta,muscenone delta,Synthetic musk,63,Synthetic musk,63,no_change
+Floralozone,floralozone,Linalool,52,Linalool,52,no_change
+Florocyclene,florocyclene,Limonene,50,Limonene,50,no_change
+Jasmacyclene,jasmacyclene,Anisaldehyde,50,Anisaldehyde,50,no_change
+Lemon Oil Sicilia,lemon oil sicilia,Linalool,50,Linalool,50,no_change
+Aldehyde C12 MNA,aldehyde c12 mna,Anisaldehyde,57,Anisaldehyde,57,no_change
+Hexyl Cinnamic Aldehyde,hexyl cinnamic aldehyde,Cinnamyl alcohol,61,Cinnamyl alcohol,61,no_change
+Aldehyde C11,aldehyde c11,Anisaldehyde,66,Anisaldehyde,66,no_change
+Heliotropin,heliotropin,Hedione,55,Hedione,55,no_change
+Indolarome 10% DPG,indolarome % dpg,Dihydromyrcenol,43,Dihydromyrcenol,48,improved
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Jasmin Absolute Base,jasmin absolute base,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Bergamot Oil,bergamot oil,Cedarwood oil,56,Cedarwood oil,56,no_change
+Methylionone 100%,methylionone %,Ionone,54,Ionone,66,improved
+Fruit Sec Firmenich 1% DEP,fruit sec firmenich % dep,Geraniol,39,Ambrette seed oil,40,improved
+Butylquinoline Secondary 10% DEP,butylquinoline secondary % dep,Linalyl butyrate,38,Linalyl butyrate,40,improved
+Ambre Gris Base,ambre gris base,Ambrette seed oil,56,Ambrette seed oil,56,no_change
+Galbanum Oil 10% DEP,galbanum oil % dep,Patchouli oil,43,Patchouli oil,48,improved
+Orange Oil,orange oil,Ionone,50,Ionone,50,no_change
+Encens Oil,encens oil,Eugenol,58,Eugenol,58,no_change
+Geranium Palmarosa OIl,geranium palmarosa oil,Citral,53,Citral,53,no_change
+Tuberose Absolute Base,tuberose absolute base,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Olibanum Oil,olibanum oil,Patchouli oil,56,Patchouli oil,56,no_change
+Isopropyl Myristate,isopropyl myristate,Linalyl propionate,48,Linalyl propionate,48,no_change
+Ethylene Brassylate ,ethylene brassylate,Methyl anthranilate,63,Methyl anthranilate,63,no_change
+Vertofix,vertofix,Vetiver oil,53,Vetiver oil,53,no_change
+Bacdanol,bacdanol,Geraniol,50,Geraniol,50,no_change
+Osyrol,osyrol,Lilial,54,Lilial,54,no_change
+Amber Core,amber core,Ambroxan,55,Ambroxan,55,no_change
+Isoraldeine 95,isoraldeine,Anisaldehyde,53,Anisaldehyde,60,improved
+Muscenone Delta,muscenone delta,Synthetic musk,63,Synthetic musk,63,no_change
+Polysantol,polysantol,Lilial,53,Lilial,53,no_change
+Kephalis,kephalis,Patchouli oil,47,Patchouli oil,47,no_change
+Mandarin Oil Green,mandarin oil green,Geraniol,53,Geraniol,53,no_change
+Romanone - Exaltone,romanone - exaltone,Lactones (gamma),58,Lactones (gamma),58,no_change
+Dihydro Ambrettolide Extra Pure,dihydro ambrettolide extra pure,Ambrette seed oil,54,Ambrette seed oil,54,no_change
+Terpineol Pure Alpha,terpineol pure alpha,Alpha-isomethyl ionone,52,Alpha-isomethyl ionone,52,no_change
+Grapefruit Oil,grapefruit oil,Geraniol,54,Geraniol,54,no_change
+Olibanum Resinoid,olibanum resinoid,Coumarin,48,Coumarin,48,no_change
+Ambrettolide,ambrettolide,Ambrette seed oil,68,Ambrette seed oil,68,no_change
+Heliotropin,heliotropin,Hedione,55,Hedione,55,no_change
+Schinus Molle Co2 ,schinus molle co2,Cinnamyl alcohol,48,Cinnamyl alcohol,48,no_change
+Amyris Oil,amyris oil,Ambrette seed oil,59,Ambrette seed oil,59,no_change
+Myrtle Oil,myrtle oil,Dihydromyrcenol,60,Dihydromyrcenol,60,no_change
+Globanone,globanone,Ionone,66,Ionone,66,no_change
+Labdanum Absolute,labdanum absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Macrolide Supra,macrolide supra,Galaxolide,48,Galaxolide,48,no_change
+Ethyl Acetyl Acetate,ethyl acetyl acetate,Linalyl acetate,68,Linalyl acetate,68,no_change
+Isobutavan,isobutavan,Isoeugenol,50,Isoeugenol,50,no_change
+Gurjun Balsam Oil,gurjun balsam oil,Sandalwood oil,45,Sandalwood oil,45,no_change
+Anethole ,anethole,Nerol,61,Nerol,61,no_change
+Alpha Ambrinol,alpha ambrinol,Alpha-isomethyl ionone,55,Alpha-isomethyl ionone,55,no_change
+Undecavertol,undecavertol,Nerol,58,Nerol,58,no_change
+Cedarleaf Oil,cedarleaf oil,Cedarwood oil,69,Cedarwood oil,69,no_change
+Safraleine,safraleine,Sandalore,52,Sandalore,52,no_change
+Benzoin Siam Resinoid,benzoin siam resinoid,Benzyl acetate,48,Benzyl acetate,48,no_change
+Cis-3 Hexenyl Acetate,cis- hexenyl acetate,Benzyl acetate,68,Benzyl acetate,72,improved
+Methyl Paracresol (Para Cresyl Methyl Ether),methyl paracresol para cresyl methyl ether,Methyl ionone,63,Methyl ionone,63,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Muscenone Delta,muscenone delta,Synthetic musk,63,Synthetic musk,63,no_change
+Tonalide,tonalide,Galaxolide,55,Galaxolide,55,no_change
+Bergamot Oil Italy,bergamot oil italy,Linalyl butyrate,58,Linalyl butyrate,58,no_change
+Lavender Oil 40/42,lavender oil,Vetiver oil,55,Vetiver oil,69,improved
+Cinnamon Oil Ceylon,cinnamon oil ceylon,Cinnamyl alcohol,57,Cinnamyl alcohol,57,no_change
+Fenugreek Oil,fenugreek oil,Eugenol,60,Eugenol,60,no_change
+Methyl Pamplemousse,methyl pamplemousse,Methyl ionone,63,Methyl ionone,63,no_change
+Suedéral IFF,suedéral iff,Ambrette seed oil,48,Ambrette seed oil,48,no_change
+Castoreum Resinoid,castoreum resinoid,Coumarin,53,Coumarin,53,no_change
+Isobutyl Quinoline,isobutyl quinoline,Ethyl vanillin,50,Ethyl vanillin,50,no_change
+Safranal,safranal,Citral,62,Citral,62,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Isoraldeine 95,isoraldeine,Anisaldehyde,53,Anisaldehyde,60,improved
+Pyranol (Florol),pyranol florol,Anisyl alcohol,57,Anisyl alcohol,57,no_change
+Bergamot Oil Bergaptene Free,bergamot oil bergaptene free,Ambrette seed oil,57,Ambrette seed oil,57,no_change
+Tonalid Tetralin,tonalid tetralin,Linalyl acetate,51,Linalyl acetate,51,no_change
+Red Berries SFE,red berries sfe,Iso E Super,46,Iso E Super,46,no_change
+Ethylene Brassylate Glycol,ethylene brassylate glycol,Methyl anthranilate,53,Methyl anthranilate,53,no_change
+Geranium Oil China,geranium oil china,Geraniol,61,Geraniol,61,no_change
+Helional,helional,Hedione,66,Hedione,66,no_change
+Ambrettolide,ambrettolide,Ambrette seed oil,68,Ambrette seed oil,68,no_change
+Okoumal,okoumal,Coumarin,53,Coumarin,53,no_change
+Cis-3-Hexenyl Salicylate,cis--hexenyl salicylate,Benzyl acetate,45,Benzyl acetate,47,improved
+Floropal,floropal,Lilial,61,Lilial,61,no_change
+Petitgrain Oil America,petitgrain oil america,Ambrette seed oil,51,Ambrette seed oil,51,no_change
+Nagarmotha Oil,nagarmotha oil,Cedarwood oil,51,Cedarwood oil,51,no_change
+Veramoss,veramoss,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Gurjun Balsam Oil,gurjun balsam oil,Sandalwood oil,45,Sandalwood oil,45,no_change
+Hexyl Cinnamic Aldehyde,hexyl cinnamic aldehyde,Cinnamyl alcohol,61,Cinnamyl alcohol,61,no_change
+Rose Oxide,rose oxide,Iso E Super,47,Iso E Super,47,no_change
+Magnolan,magnolan,Eugenol,53,Eugenol,53,no_change
+Cyclamen Aldehyde,cyclamen aldehyde,Anisaldehyde,55,Anisaldehyde,55,no_change
+Ylang Oil,ylang oil,Sandalwood oil,52,Sandalwood oil,52,no_change
+Aldehyde Cinnamic,aldehyde cinnamic,Cinnamyl alcohol,60,Cinnamyl alcohol,60,no_change
+Pink Pepper Oil,pink pepper oil,Vetiver oil,53,Vetiver oil,53,no_change
+Terpineol Extra,terpineol extra,Linalyl acetate,55,Linalyl acetate,55,no_change
+Aldehyde C14,aldehyde c14,Anisaldehyde,66,Anisaldehyde,66,no_change
+Reseda Body,reseda body,Ambrette seed oil,42,Ambrette seed oil,42,no_change
+Dimetol,dimetol,Dihydromyrcenol,58,Dihydromyrcenol,58,no_change
+Floralozone,floralozone,Linalool,52,Linalool,52,no_change
+Allyl Capronate 10% DPG,allyl capronate % dpg,Linalyl propionate,60,Linalyl propionate,64,improved
+Chamomile Oil Romania,chamomile oil romania,Patchouli oil,52,Patchouli oil,52,no_change
+Damascenone,damascenone,Synthetic musk,66,Synthetic musk,66,no_change
+Oud 10760 Base,oud base,Linalool,33,Iso E Super,42,improved
+Anethole,anethole,Nerol,61,Nerol,61,no_change
+Majantol,majantol,Geraniol,50,Geraniol,50,no_change
+Cis-3-Hexenol,cis--hexenol,Isoeugenol,60,Isoeugenol,66,improved
+Dimethyl Phenylethyl Carbinol,dimethyl phenylethyl carbinol,Linalool,52,Linalool,52,no_change
+Hydroxyol,hydroxyol,Dihydromyrcenol,66,Dihydromyrcenol,66,no_change
+Veloutone 10% DPG,veloutone % dpg,Lactones (gamma),48,Limonene,54,improved
+Verdox,verdox,Nerol,54,Nerol,54,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Bacdanol,bacdanol,Geraniol,50,Geraniol,50,no_change
+Boisambrene Forte,boisambrene forte,Ambrette seed oil,52,Ambrette seed oil,52,no_change
+Cedramber,cedramber,Cashmeran,55,Cashmeran,55,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Osyrol,osyrol,Lilial,54,Lilial,54,no_change
+Tonalid Tetralin,tonalid tetralin,Linalyl acetate,51,Linalyl acetate,51,no_change
+Macrolide Supra Exaltolide,macrolide supra exaltolide,Galaxolide,44,Galaxolide,44,no_change
+Okoumal,okoumal,Coumarin,53,Coumarin,53,no_change
+Olibanum Oil,olibanum oil,Patchouli oil,56,Patchouli oil,56,no_change
+Nagarmotha Oil,nagarmotha oil,Cedarwood oil,51,Cedarwood oil,51,no_change
+Schinus Molle CO₂ ,schinus molle co₂,Cinnamyl alcohol,50,Cinnamyl alcohol,50,no_change
+Muscenone Delta,muscenone delta,Synthetic musk,63,Synthetic musk,63,no_change
+Myrrh Oil,myrrh oil,Dihydromyrcenol,52,Dihydromyrcenol,52,no_change
+Alpha Ambrinol,alpha ambrinol,Alpha-isomethyl ionone,55,Alpha-isomethyl ionone,55,no_change
+Cardamom Oil,cardamom oil,Cedarwood oil,64,Cedarwood oil,64,no_change
+Eucalyptol,eucalyptol,Eugenol,47,Eugenol,47,no_change
+Geranium Oil China,geranium oil china,Geraniol,61,Geraniol,61,no_change
+L-Carvone 10% DPG,l-carvone % dpg,Cedarwood oil,48,Cedarwood oil,53,improved
+Ambrocenide,ambrocenide,Ambroxan,63,Ambroxan,63,no_change
+Terpineol Extra,terpineol extra,Linalyl acetate,55,Linalyl acetate,55,no_change
+Myrtle Oil Tunisia,myrtle oil tunisia,Ambrette seed oil,57,Ambrette seed oil,57,no_change
+Rose Oil Bulgaria,rose oil bulgaria,Ambrette seed oil,52,Ambrette seed oil,52,no_change
+Terpinen-4-ol,terpinen--ol,Vetiver oil,50,Vetiver oil,54,improved
+Rose Oxide 10% DPG,rose oxide % dpg,Hydroxycitronellal,43,Hydroxycitronellal,43,no_change
+Thymol Crystal,thymol crystal,Methyl cedryl ketone,52,Methyl cedryl ketone,52,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Vertofix,vertofix,Vetiver oil,53,Vetiver oil,53,no_change
+Lemon Oil Distilled Sicilia,lemon oil sicilia,Vetiver oil,42,Linalool,50,improved
+Methyl Pamplemousse,methyl pamplemousse,Methyl ionone,63,Methyl ionone,63,no_change
+Bacdanol,bacdanol,Geraniol,50,Geraniol,50,no_change
+"Amberketal 8,5% IPM",amberketal % ipm,Ambrette seed oil,45,Ambrette seed oil,51,improved
+Caryophyllene Pure,caryophyllene pure,Methyl cedryl ketone,47,Methyl cedryl ketone,47,no_change
+Paracresyl Phenylacetate Crystal,paracresyl phenylacetate crystal,Linalyl propionate,40,Linalyl propionate,40,no_change
+Vetynal,vetynal,Citral,53,Citral,53,no_change
+Verdox,verdox,Nerol,54,Nerol,54,no_change
+Polysantol,polysantol,Lilial,53,Lilial,53,no_change
+Timberol (Timber Forte),timberol timber forte,Vetiver oil,43,Vetiver oil,43,no_change
+Alpha Terpineol Pure,alpha terpineol pure,Alpha-isomethyl ionone,52,Alpha-isomethyl ionone,52,no_change
+Ginger Oil,ginger oil,Nerol,66,Nerol,66,no_change
+Isoeugenyl Acetate Crystal,isoeugenyl acetate crystal,Benzyl acetate,66,Benzyl acetate,66,no_change
+Floralozone,floralozone,Linalool,52,Linalool,52,no_change
+Butyl Quinoline Secondary,butyl quinoline secondary,Linalyl butyrate,48,Linalyl butyrate,48,no_change
+Vetysantal,vetysantal,Citral,55,Citral,55,no_change
+Rose Oxide,rose oxide,Iso E Super,47,Iso E Super,47,no_change
+Geranyl Formate,geranyl formate,Benzyl acetate,55,Benzyl acetate,55,no_change
+Methyl Heptenone Pure,methyl heptenone pure,Methyl ionone,64,Methyl ionone,64,no_change
+Ethyl Phenylacetate,ethyl phenylacetate,Ethyl vanillin,52,Ethyl vanillin,52,no_change
+Veloutone,veloutone,Ionone,53,Ionone,53,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Vertofix,vertofix,Vetiver oil,53,Vetiver oil,53,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Ethylene Brassylate,ethylene brassylate,Methyl anthranilate,63,Methyl anthranilate,63,no_change
+Olibanum Oil,olibanum oil,Patchouli oil,56,Patchouli oil,56,no_change
+Norlimbanol ,norlimbanol,Geraniol,52,Geraniol,52,no_change
+Lemon Oil Italy,lemon oil italy,Linalool,52,Linalool,52,no_change
+Cosmone,cosmone,Ionone,61,Ionone,61,no_change
+Vetynal (Caryophyllene Acetate),vetynal caryophyllene acetate,Benzyl acetate,66,Benzyl acetate,66,no_change
+Nutmeg Oil Safrole Free,nutmeg oil safrole free,Ambrette seed oil,55,Ambrette seed oil,55,no_change
+Camphene,camphene,Cashmeran,58,Cashmeran,58,no_change
+Copahu Balsam (Copaiba Balsam Oil),copahu balsam copaiba balsam oil,Cinnamyl alcohol,48,Cinnamyl alcohol,48,no_change
+Alpha Pinene,alpha pinene,Limonene,60,Limonene,60,no_change
+Black Pepper Oil India,black pepper oil india,Ambrette seed oil,46,Ambrette seed oil,46,no_change
+Borneol ,borneol,Nerol,66,Nerol,66,no_change
+Eucalyptus Globulus Oil,eucalyptus globulus oil,Patchouli oil,50,Patchouli oil,50,no_change
+Galbex 183,galbex,Galaxolide,40,Galaxolide,50,improved
+Hexyl Cinnamic Aldehyde,hexyl cinnamic aldehyde,Cinnamyl alcohol,61,Cinnamyl alcohol,61,no_change
+Maltol ,maltol,Linalool,57,Linalool,57,no_change
+Terpinen-4-ol,terpinen--ol,Vetiver oil,50,Vetiver oil,54,improved
+Damascone Beta,damascone beta,Synthetic musk,57,Synthetic musk,57,no_change
+Delta Carene,delta carene,Methyl cedryl ketone,50,Methyl cedryl ketone,50,no_change
+Givescone,givescone,Synthetic musk,62,Synthetic musk,62,no_change
+Angelica Seed Oil,angelica seed oil,Ambrette seed oil,64,Ambrette seed oil,64,no_change
+Schinus Molle CO2,schinus molle co2,Cinnamyl alcohol,48,Cinnamyl alcohol,48,no_change
+Musk C14,musk c14,Musk ketone,66,Musk ketone,66,no_change
+Ambrettolide,ambrettolide,Ambrette seed oil,68,Ambrette seed oil,68,no_change
+Beta Pinene,beta pinene,Limonene,52,Limonene,52,no_change
+Butyl Quinoline Secondary,butyl quinoline secondary,Linalyl butyrate,48,Linalyl butyrate,48,no_change
+Camphre,camphre,Cashmeran,50,Cashmeran,50,no_change
+Damascone Alpha,damascone alpha,Lactones (gamma),57,Lactones (gamma),57,no_change
+Methyl Cyclopentenolone,methyl cyclopentenolone,Methyl cedryl ketone,69,Methyl cedryl ketone,69,no_change
+Pine Oil ,pine oil,Vetiver oil,63,Vetiver oil,63,no_change
+Aldehyde C12 MNA,aldehyde c12 mna,Anisaldehyde,57,Anisaldehyde,57,no_change
+Longifolene,longifolene,Limonene,63,Limonene,63,no_change
+Thymol Crystal,thymol crystal,Methyl cedryl ketone,52,Methyl cedryl ketone,52,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Ambrox Super ,ambrox super,Iso E Super,62,Iso E Super,62,no_change
+Ambrettolide HC,ambrettolide hc,Ambrette seed oil,62,Ambrette seed oil,62,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Evernyl ,evernyl,Eugenol,57,Eugenol,57,no_change
+Akigalawood,akigalawood,Galaxolide,57,Galaxolide,57,no_change
+Nutmeg Oil Indonesia Orpur Givaudan,nutmeg oil indonesia orpur givaudan,Vetiver oil,42,Vetiver oil,42,no_change
+Safraleine,safraleine,Sandalore,52,Sandalore,52,no_change
+Nutmeg Absolute India Orpur Givaudan,nutmeg absolute india orpur givaudan,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Petitgrain Mandarin Oil,petitgrain mandarin oil,Vetiver oil,47,Vetiver oil,47,no_change
+Sweet Orange Oil Brazil Orpur Givaudan,sweet orange oil brazil orpur givaudan,Vetiver oil,42,Vetiver oil,42,no_change
+Sicilian Lemon 5 Fold Oil Orpur Givaudan,sicilian lemon fold oil orpur givaudan,Vetiver oil,42,Vetiver oil,42,no_change
+Butylated Hydroxytoluene,butylated hydroxytoluene,Hydroxycitronellal,54,Hydroxycitronellal,54,no_change
+Lindenol,lindenol,Limonene,62,Limonene,62,no_change
+Violet Leaf Absolute 10%,violet leaf absolute %,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Immortelle Absolute Corse Givaudan 10%,immortelle absolute corse givaudan %,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Frankincense Somalia Oil Orpur Givaudan,frankincense somalia oil orpur givaudan,Vetiver oil,42,Vetiver oil,42,no_change
+Copaíba Balsam Oil,copaíba balsam oil,Sandalwood oil,50,Sandalwood oil,50,no_change
+Cistus Oil,cistus oil,Ambrette seed oil,59,Ambrette seed oil,59,no_change
+Suederal LT,suederal lt,Lilial,50,Lilial,50,no_change
+Shiso Oil 10%,shiso oil %,Ambrette seed oil,48,Patchouli oil,54,improved
+Red Thyme Oil,red thyme oil,Vetiver oil,58,Vetiver oil,58,no_change
+Triplal,triplal,Citral,61,Citral,61,no_change
+Methyl Pamplemousse 10%,methyl pamplemousse %,Methyl ionone,63,Methyl ionone,63,no_change
+Geranium Bourbon Oil Maroc Orpur Givaudan,geranium bourbon oil maroc orpur givaudan,Vetiver oil,42,Vetiver oil,42,no_change
+Tonquitone IFF,tonquitone iff,Ionone,60,Ionone,60,no_change
+Manzanate,manzanate,Benzyl acetate,56,Benzyl acetate,56,no_change
+Osmanthus Absolute Orpur Givaudan,osmanthus absolute orpur givaudan,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Total,total,Citral,54,Citral,54,no_change
+PRODUCT NAME,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Isoraldeine 70 Givaudan  ,isoraldeine givaudan,Anisaldehyde,51,Anisaldehyde,56,improved
+DPG,dpg,Limonene,33,Limonene,33,no_change
+Geranium Egypt Oil  ,geranium egypt oil,Geraniol,61,Geraniol,61,no_change
+Clary Sage Oil  ,clary sage oil,Ambrette seed oil,58,Ambrette seed oil,58,no_change
+DMBC  ,dmbc,Dihydromyrcenol,42,Dihydromyrcenol,42,no_change
+Bergamot Oil  ,bergamot oil,Cedarwood oil,56,Cedarwood oil,56,no_change
+Petitgrain Paraguay Oil  ,petitgrain paraguay oil,Vetiver oil,47,Vetiver oil,47,no_change
+"Iris Concrete Natural
+(Firmenich Replacer In Modern Version)  ",iris concrete firmenich replacer in modern version,Linalyl acetate,35,Linalyl acetate,36,improved
+Cassione Firmenich,cassione firmenich,Methyl ionone,51,Methyl ionone,51,no_change
+Patchone IFF,patchone iff,Patchouli oil,64,Patchouli oil,64,no_change
+"Fixateur 404 Firmenich
+(505 In Modern Version)  ",fixateur firmenich in modern version,Linalool,36,Linalyl acetate,35,no_change
+C11 Aldehyde  ,c11 aldehyde,Anisaldehyde,66,Anisaldehyde,66,no_change
+Lemon Oil  ,lemon oil,Cedarwood oil,54,Cedarwood oil,54,no_change
+Cistus Oil  ,cistus oil,Ambrette seed oil,59,Ambrette seed oil,59,no_change
+Costus Oliffac  ,costus oliffac,Patchouli oil,43,Patchouli oil,43,no_change
+Nectarol Firmenich  ,nectarol firmenich,Linalool,43,Linalool,43,no_change
+Tonka Beans Absolute  ,tonka beans absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Heliotropin  ,heliotropin,Hedione,55,Hedione,55,no_change
+Isobutylquinoline  ,isobutylquinoline,Ionone,52,Ionone,52,no_change
+Cinnamon Leaves Oil  ,cinnamon leaves oil,Cinnamal,59,Cinnamal,59,no_change
+TOTAL,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Tonalide,tonalide,Galaxolide,55,Galaxolide,55,no_change
+Cis-3-Hexenyl Salicylate,cis--hexenyl salicylate,Benzyl acetate,45,Benzyl acetate,47,improved
+Cyclamen Aldehyde,cyclamen aldehyde,Anisaldehyde,55,Anisaldehyde,55,no_change
+Amyl Salicylate,amyl salicylate,Lactones (gamma),50,Lactones (gamma),50,no_change
+Indisan,indisan,Ionone,46,Ionone,46,no_change
+Ethyl Salicylate,ethyl salicylate,Ethyl vanillin,60,Ethyl vanillin,60,no_change
+Indole,indole,Ionone,66,Ionone,66,no_change
+Koavone,koavone,Ionone,61,Ionone,61,no_change
+Vertofix Coeur,vertofix coeur,Vetiver oil,48,Vetiver oil,48,no_change
+Hyacinth Body 3,hyacinth body,Benzyl acetate,45,Benzyl acetate,48,improved
+Majantol,majantol,Geraniol,50,Geraniol,50,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+TEC,tec,Vetiver oil,40,Vetiver oil,40,no_change
+Isomuscone / Cyclohexadecanone,isomuscone / cyclohexadecanone,Alpha-isomethyl ionone,52,Alpha-isomethyl ionone,52,no_change
+Boisambrene Forte,boisambrene forte,Ambrette seed oil,52,Ambrette seed oil,52,no_change
+Lemon Oil Italy,lemon oil italy,Linalool,52,Linalool,52,no_change
+Phenyl Hexanol,phenyl hexanol,Benzyl alcohol,57,Benzyl alcohol,57,no_change
+Mahagonate,mahagonate,Lactones (gamma),52,Lactones (gamma),52,no_change
+"Amberketal 8,5% IPM",amberketal % ipm,Ambrette seed oil,45,Ambrette seed oil,51,improved
+Schinus Molle CO₂ ,schinus molle co₂,Cinnamyl alcohol,50,Cinnamyl alcohol,50,no_change
+Ambrettolide,ambrettolide,Ambrette seed oil,68,Ambrette seed oil,68,no_change
+Sweet Orange Oil,sweet orange oil,Ambrette seed oil,60,Ambrette seed oil,60,no_change
+Caryophyllene Pure,caryophyllene pure,Methyl cedryl ketone,47,Methyl cedryl ketone,47,no_change
+Black Pepper Oil,black pepper oil,Ambrette seed oil,54,Ambrette seed oil,54,no_change
+Amyris Oil,amyris oil,Ambrette seed oil,59,Ambrette seed oil,59,no_change
+Nutmeg Oil Safrole Free,nutmeg oil safrole free,Ambrette seed oil,55,Ambrette seed oil,55,no_change
+Ambrocenide,ambrocenide,Ambroxan,63,Ambroxan,63,no_change
+Alpha Terpineol Pure,alpha terpineol pure,Alpha-isomethyl ionone,52,Alpha-isomethyl ionone,52,no_change
+Geranium Oil China,geranium oil china,Geraniol,61,Geraniol,61,no_change
+Tetrahydrofurfuryl Alcohol 10% DPG,tetrahydrofurfuryl alcohol % dpg,Anisyl alcohol,66,Anisyl alcohol,66,no_change
+Globanone,globanone,Ionone,66,Ionone,66,no_change
+Menthone L,menthone l,Limonene,55,Limonene,55,no_change
+Nootkatone Crystal min98%,nootkatone crystal min98%,Methyl cedryl ketone,45,Methyl cedryl ketone,45,no_change
+Rose Oxide,rose oxide,Iso E Super,47,Iso E Super,47,no_change
+Ethyl Salicylate,ethyl salicylate,Ethyl vanillin,60,Ethyl vanillin,60,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Bergamot Oil Bergaptene Free,bergamot oil bergaptene free,Ambrette seed oil,57,Ambrette seed oil,57,no_change
+TEC – Triethyl Citrate,tec – triethyl citrate,Citronellyl acetate,61,Citronellyl acetate,61,no_change
+Vertofix,vertofix,Vetiver oil,53,Vetiver oil,53,no_change
+Benzylacetone,benzylacetone,Benzyl acetate,68,Benzyl acetate,68,no_change
+Frambinone Methyl Ether,frambinone methyl ether,Methyl ionone,66,Methyl ionone,66,no_change
+Polysantol,polysantol,Lilial,53,Lilial,53,no_change
+Osyrol,osyrol,Lilial,54,Lilial,54,no_change
+Cedryl Acetate Crystals,cedryl acetate crystals,Benzyl acetate,66,Benzyl acetate,66,no_change
+Amber Core,amber core,Ambroxan,55,Ambroxan,55,no_change
+Butyl Quinoline Secondary,butyl quinoline secondary,Linalyl butyrate,48,Linalyl butyrate,48,no_change
+Caryophyllene Pur,caryophyllene pur,Methyl cedryl ketone,43,Methyl cedryl ketone,43,no_change
+Galbex 183,galbex,Galaxolide,40,Galaxolide,50,improved
+4 Vinyl Guaiacol,vinyl guaiacol,Linalool,58,Linalool,62,improved
+Heliotropin,heliotropin,Hedione,55,Hedione,55,no_change
+Isoeugenyl Acetate Crystal,isoeugenyl acetate crystal,Benzyl acetate,66,Benzyl acetate,66,no_change
+Pepper Sichuan Oil,pepper sichuan oil,Patchouli oil,51,Patchouli oil,51,no_change
+Ethyl Maltol,ethyl maltol,Ethyl vanillin,69,Ethyl vanillin,69,no_change
+Eucalyptus Globulus Oil,eucalyptus globulus oil,Patchouli oil,50,Patchouli oil,50,no_change
+Labdanum Absolute,labdanum absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Thymol Crystal,thymol crystal,Methyl cedryl ketone,52,Methyl cedryl ketone,52,no_change
+Cedarleaf Oil,cedarleaf oil,Cedarwood oil,69,Cedarwood oil,69,no_change
+Diphenyl Oxide,diphenyl oxide,Limonene,52,Limonene,52,no_change
+Veramoss,veramoss,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Caryophyllene Acetate,caryophyllene acetate,Benzyl acetate,66,Benzyl acetate,66,no_change
+Terpineol Pure Alpha,terpineol pure alpha,Alpha-isomethyl ionone,52,Alpha-isomethyl ionone,52,no_change
+4-Ethyl Guaiacol,-ethyl guaiacol,Ethyl vanillin,60,Ethyl vanillin,64,improved
+Creosol,creosol,Citronellol,55,Citronellol,55,no_change
+Methyl Heptenone Pur,methyl heptenone pur,Methyl ionone,66,Methyl ionone,66,no_change
+Styrax Vulcain,styrax vulcain,Linalyl butyrate,53,Linalyl butyrate,53,no_change
+Acetophenone,acetophenone,Ionone,55,Ionone,55,no_change
+Geranyl Formate,geranyl formate,Benzyl acetate,55,Benzyl acetate,55,no_change
+Methyl Paracresol,methyl paracresol,Methyl ionone,63,Methyl ionone,63,no_change
+Florol,florol,Linalool,57,Linalool,57,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Bergamot Oil,bergamot oil,Cedarwood oil,56,Cedarwood oil,56,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Alpha Cedrol,alpha cedrol,Alpha-isomethyl ionone,58,Alpha-isomethyl ionone,58,no_change
+Triethyl Citrate,triethyl citrate,Citronellyl acetate,62,Citronellyl acetate,62,no_change
+Polysantol,polysantol,Lilial,53,Lilial,53,no_change
+Amyris Oil,amyris oil,Ambrette seed oil,59,Ambrette seed oil,59,no_change
+Red Thyme Oil,red thyme oil,Vetiver oil,58,Vetiver oil,58,no_change
+Osyrol,osyrol,Lilial,54,Lilial,54,no_change
+Heliotropin 50,heliotropin,Hedione,47,Hedione,55,improved
+Sandela 85 IPM,sandela ipm,Sandalwood oil,50,Sandalwood oil,56,improved
+Ambrocenide 10,ambrocenide,Ambroxan,54,Ambroxan,63,improved
+Ambercore,ambercore,Ambroxan,58,Ambroxan,58,no_change
+Pyralone,pyralone,Lilial,61,Lilial,61,no_change
+Bulgarian Lavender Oil,bulgarian lavender oil,Vetiver oil,48,Vetiver oil,48,no_change
+Neroli Oil,neroli oil,Nerol,66,Nerol,66,no_change
+Cade Oil 50%,cade oil %,Cedarwood oil,58,Cedarwood oil,66,improved
+Suederal ,suederal,Citral,50,Citral,50,no_change
+Ambrox Super,ambrox super,Iso E Super,62,Iso E Super,62,no_change
+Cardamom Oil,cardamom oil,Cedarwood oil,64,Cedarwood oil,64,no_change
+Hydrocarboresine,hydrocarboresine,Hydroxycitronellal,58,Hydroxycitronellal,58,no_change
+Olibanum Oil,olibanum oil,Patchouli oil,56,Patchouli oil,56,no_change
+Styrax Essence,styrax essence,Oakmoss absolute,45,Oakmoss absolute,45,no_change
+Geranium Africa Oil,geranium africa oil,Geraniol,59,Geraniol,59,no_change
+Ylang Oil,ylang oil,Sandalwood oil,52,Sandalwood oil,52,no_change
+Rosemary Oil,rosemary oil,Cedarwood oil,56,Cedarwood oil,56,no_change
+Ethyl Maltol,ethyl maltol,Ethyl vanillin,69,Ethyl vanillin,69,no_change
+Allspice Oil,allspice oil,Patchouli oil,56,Patchouli oil,56,no_change
+Phenyl Propyl Alcohol,phenyl propyl alcohol,Benzyl alcohol,68,Benzyl alcohol,68,no_change
+Vetikolacetat,vetikolacetat,Vetiver oil,50,Vetiver oil,50,no_change
+Cistus Oil,cistus oil,Ambrette seed oil,59,Ambrette seed oil,59,no_change
+Black Pepper Oil,black pepper oil,Ambrette seed oil,54,Ambrette seed oil,54,no_change
+Cedrenol,cedrenol,Dihydromyrcenol,66,Dihydromyrcenol,66,no_change
+Agarwood Oil Vietnam,agarwood oil vietnam,Cedarwood oil,60,Cedarwood oil,60,no_change
+Fir Balsam Absoute,fir balsam absoute,Oakmoss absolute,58,Oakmoss absolute,58,no_change
+Opoponax Oil,opoponax oil,Linalyl propionate,60,Linalyl propionate,60,no_change
+Jasmine Absolute,jasmine absolute,Oakmoss absolute,68,Oakmoss absolute,68,no_change
+Mysore Acetate,mysore acetate,Isoamyl acetate,68,Isoamyl acetate,68,no_change
+Butylated Hydroxytoluene,butylated hydroxytoluene,Hydroxycitronellal,54,Hydroxycitronellal,54,no_change
+Hexyl Tiglate,hexyl tiglate,Benzyl acetate,55,Benzyl acetate,55,no_change
+Gingergrass Oil,gingergrass oil,Vetiver oil,53,Vetiver oil,53,no_change
+Tonquitone,tonquitone,Ionone,62,Ionone,62,no_change
+Evernyl,evernyl,Eugenol,57,Eugenol,57,no_change
+Aldehyde C-10,aldehyde c-,Anisaldehyde,64,Anisaldehyde,72,improved
+Mayol,mayol,Dihydromyrcenol,53,Dihydromyrcenol,53,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Ambrox Super,ambrox super,Iso E Super,62,Iso E Super,62,no_change
+Helvetolide,helvetolide,Galaxolide,57,Galaxolide,57,no_change
+Globanone,globanone,Ionone,66,Ionone,66,no_change
+Ethyl Maltol,ethyl maltol,Ethyl vanillin,69,Ethyl vanillin,69,no_change
+Isoraldeine 70,isoraldeine,Anisaldehyde,53,Anisaldehyde,60,improved
+Iris Absolute Orpur Givaudan,iris absolute orpur givaudan,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Olibanum Oil,olibanum oil,Patchouli oil,56,Patchouli oil,56,no_change
+Lemon Oil,lemon oil,Cedarwood oil,54,Cedarwood oil,54,no_change
+Fructone,fructone,Synthetic musk,66,Synthetic musk,66,no_change
+Cinnamic Aldehyde 10% DPG,cinnamic aldehyde % dpg,Cinnamyl alcohol,50,Cinnamyl alcohol,54,improved
+Butyl Quinoline Secondary Givaudan,butyl quinoline secondary givaudan,Ethyl vanillin,45,Ethyl vanillin,45,no_change
+Cis-3-Hexenol,cis--hexenol,Isoeugenol,60,Isoeugenol,66,improved
+Eucalyptus Globulus Oil,eucalyptus globulus oil,Patchouli oil,50,Patchouli oil,50,no_change
+Maltol Crystal,maltol crystal,Linalyl acetate,48,Linalyl acetate,48,no_change
+Stemone,stemone,Hedione,57,Hedione,57,no_change
+Isopropyl Quinoline Givaudan,isopropyl quinoline givaudan,Linalyl propionate,47,Linalyl propionate,47,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Bergamot Oil Brazil,bergamot oil brazil,Vetiver oil,46,Vetiver oil,46,no_change
+Tonalide,tonalide,Galaxolide,55,Galaxolide,55,no_change
+Vertofix Coeur,vertofix coeur,Vetiver oil,48,Vetiver oil,48,no_change
+Amyl Salicylate,amyl salicylate,Lactones (gamma),50,Lactones (gamma),50,no_change
+Clove Leaf Oil,clove leaf oil,Vetiver oil,56,Vetiver oil,56,no_change
+Orange Oil Sweet,orange oil sweet,Ambrette seed oil,60,Ambrette seed oil,60,no_change
+Geranium Oil Egypt,geranium oil egypt,Geraniol,61,Geraniol,61,no_change
+Ylang Ylang Oil II,ylang ylang oil ii,Ambrette seed oil,48,Ambrette seed oil,48,no_change
+Precyclemone B IFF,precyclemone b iff,Limonene,44,Limonene,44,no_change
+Muscenone Delta,muscenone delta,Synthetic musk,63,Synthetic musk,63,no_change
+Cinnamon Oil Ceylon,cinnamon oil ceylon,Cinnamyl alcohol,57,Cinnamyl alcohol,57,no_change
+Nutmeg Oil,nutmeg oil,Vetiver oil,57,Vetiver oil,57,no_change
+Ambrettolide,ambrettolide,Ambrette seed oil,68,Ambrette seed oil,68,no_change
+Basil Oil Comorres,basil oil comorres,Ambrette seed oil,51,Ambrette seed oil,51,no_change
+Total,total,Citral,54,Citral,54,no_change
+Jasmonal H,jasmonal h,Hedione,54,Hedione,54,no_change
+Ethyl Acetyl acetate,ethyl acetyl acetate,Linalyl acetate,68,Linalyl acetate,68,no_change
+Gurjum oil rectified,gurjum oil rectified,Ambrette seed oil,54,Ambrette seed oil,54,no_change
+Clary Sage Absolute,clary sage absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Veltol Plus,veltol plus,Vetiver oil,45,Vetiver oil,45,no_change
+Ylang Ylang oil,ylang ylang oil,Sandalwood oil,52,Sandalwood oil,52,no_change
+Iris Resinoid,iris resinoid,Ambrette seed oil,46,Ambrette seed oil,46,no_change
+Indole,indole,Ionone,66,Ionone,66,no_change
+DEP,dep,Hedione,40,Hedione,40,no_change
+Isubutylquinoleine,isubutylquinoleine,Linalyl butyrate,47,Linalyl butyrate,47,no_change
+Benzoin Resinoid,benzoin resinoid,Benzyl acetate,50,Benzyl acetate,50,no_change
+Cyclamen Aldehyde,cyclamen aldehyde,Anisaldehyde,55,Anisaldehyde,55,no_change
+Phenylacetic Aldehyde,phenylacetic aldehyde,Anisaldehyde,48,Anisaldehyde,48,no_change
+C 9 Aldehyde,c aldehyde,Anisaldehyde,66,Anisaldehyde,72,improved
+C 8 Aldehyde,c aldehyde,Anisaldehyde,66,Anisaldehyde,72,improved
+C 14 Aldehyde,c aldehyde,Anisaldehyde,64,Anisaldehyde,72,improved
+TOTAL,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Ambreine,ambreine,Ambroxan,62,Ambroxan,62,no_change
+Ambrettolide,ambrettolide,Ambrette seed oil,68,Ambrette seed oil,68,no_change
+Cedrene,cedrene,Hedione,57,Hedione,57,no_change
+Cedrenol,cedrenol,Dihydromyrcenol,66,Dihydromyrcenol,66,no_change
+Cinnamic Aldehyde,cinnamic aldehyde,Cinnamyl alcohol,60,Cinnamyl alcohol,60,no_change
+Cognac Oil White (Lie de Vin),cognac oil white lie de vin,Vetiver oil,42,Vetiver oil,42,no_change
+Copaiba Oil,copaiba oil,Patchouli oil,58,Patchouli oil,58,no_change
+Ethylene Brassylate,ethylene brassylate,Methyl anthranilate,63,Methyl anthranilate,63,no_change
+Florol,florol,Linalool,57,Linalool,57,no_change
+Galbex 183,galbex,Galaxolide,40,Galaxolide,50,improved
+Hydratropic Aldehyde Propylene Glycol Acetal ,hydratropic aldehyde propylene glycol acetal,Hydroxyisohexyl 3-cyclohexene carboxaldehyde,54,Hydroxyisohexyl 3-cyclohexene carboxaldehyde,54,no_change
+Javanol,javanol,Geraniol,53,Geraniol,53,no_change
+Karanal,karanal,Citral,66,Citral,66,no_change
+Kephalis,kephalis,Patchouli oil,47,Patchouli oil,47,no_change
+Labdanum Absolute,labdanum absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Ciste Labdanum Oil,ciste labdanum oil,Cedarwood oil,51,Cedarwood oil,51,no_change
+Delta Muscenone,delta muscenone,Synthetic musk,63,Synthetic musk,63,no_change
+Myrrh Oil,myrrh oil,Dihydromyrcenol,52,Dihydromyrcenol,52,no_change
+Myrtle Oil,myrtle oil,Dihydromyrcenol,60,Dihydromyrcenol,60,no_change
+Nagarmotha Oil,nagarmotha oil,Cedarwood oil,51,Cedarwood oil,51,no_change
+Olibanum Oil,olibanum oil,Patchouli oil,56,Patchouli oil,56,no_change
+Opoponax Absolute,opoponax absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Orange Oil,orange oil,Ionone,50,Ionone,50,no_change
+Tabac Dodecane / Tobacarol,tabac dodecane / tobacarol,Lactones (gamma),48,Lactones (gamma),48,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Ethylene Brassylate,ethylene brassylate,Methyl anthranilate,63,Methyl anthranilate,63,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Boisambrene Forte,boisambrene forte,Ambrette seed oil,52,Ambrette seed oil,52,no_change
+Muscenone Delta,muscenone delta,Synthetic musk,63,Synthetic musk,63,no_change
+Macrolide,macrolide,Galaxolide,63,Galaxolide,63,no_change
+Hexadecanolide,hexadecanolide,Galaxolide,58,Galaxolide,58,no_change
+Ambrettolide HC Supreme,ambrettolide hc supreme,Ambrette seed oil,65,Ambrette seed oil,65,no_change
+Vegetable Glycerin USP,vegetable glycerin usp,Citral,40,Citral,40,no_change
+Star Anise Oil 10% DPG,star anise oil % dpg,Cedarwood oil,47,Cedarwood oil,51,improved
+Diethyl Phthalate,diethyl phthalate,Benzyl acetate,60,Benzyl acetate,60,no_change
+Zenolide,zenolide,Galaxolide,55,Galaxolide,55,no_change
+Tarragon Oil 10% DPG,tarragon oil % dpg,Cedarwood oil,50,Cedarwood oil,55,improved
+Orange Oil Brazil,orange oil brazil,Ambrette seed oil,47,Ambrette seed oil,47,no_change
+Styryl Acetate 10% DPG,styryl acetate % dpg,Benzyl acetate,66,Benzyl acetate,66,no_change
+Geranyl Acetate Pure 10% DPG,geranyl acetate pure % dpg,Benzyl acetate,66,Benzyl acetate,66,no_change
+Cis-3-Hexenyl Acetate 10% DPG,cis--hexenyl acetate % dpg,Benzyl acetate,66,Benzyl acetate,66,no_change
+Agrumex 10% DPG,agrumex % dpg,Eugenol,32,Ambrette seed oil,35,improved
+Anisic Aldehyde 10% DPG,anisic aldehyde % dpg,Anisaldehyde,47,Anisaldehyde,51,improved
+Aldehyde C-18 10% DPG,aldehyde c- % dpg,Anisaldehyde,50,Anisaldehyde,61,improved
+Phenylacetic Aldehyde DMA 10% DEP,phenylacetic aldehyde dma % dep,Hydroxyisohexyl 3-cyclohexene carboxaldehyde,44,Hydroxyisohexyl 3-cyclohexene carboxaldehyde,43,no_change
+Amarocit 10% DPG,amarocit % dpg,Ambrette seed oil,43,Ambrette seed oil,48,improved
+Methyl Benzoate 10% DPG,methyl benzoate % dpg,Methyl ionone,63,Methyl ionone,63,no_change
+Isoraldeine 70 10% DPG,isoraldeine % dpg,Linalool,44,Anisaldehyde,51,improved
+Ethyl Maltol 10% DPG,ethyl maltol % dpg,Ethyl vanillin,54,Ethyl vanillin,60,improved
+Florol 10% DPG,florol % dpg,Geraniol,38,Geraniol,44,improved
+Rose Absolute Bulgaria 10% DEP,rose absolute bulgaria % dep,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Bornyl Acetate 10% DPG,bornyl acetate % dpg,Benzyl acetate,68,Benzyl acetate,75,improved
+Octyl Acetate 10% DPG,octyl acetate % dpg,Benzyl acetate,66,Isoamyl acetate,68,improved
+Agrumex,agrumex,Ambroxan,40,Ambroxan,40,no_change
+Phenylethyl Alcohol 10% DPG,phenylethyl alcohol % dpg,Anisyl alcohol,66,Anisyl alcohol,66,no_change
+Amarocit,amarocit,Alpha-isomethyl ionone,50,Alpha-isomethyl ionone,50,no_change
+Ambrocenide 10% DPG,ambrocenide % dpg,Ambroxan,46,Ambroxan,52,improved
+Bergamot Oil Italy,bergamot oil italy,Linalyl butyrate,58,Linalyl butyrate,58,no_change
+BHT,bht,Benzyl acetate,31,Benzyl acetate,31,no_change
+Canthoxal,canthoxal,Patchouli oil,55,Patchouli oil,55,no_change
+Cascalone,cascalone,Synthetic musk,62,Synthetic musk,62,no_change
+Cinnamon Leaf Oil,cinnamon leaf oil,Cinnamal,64,Cinnamal,64,no_change
+Coranol,coranol,Geraniol,66,Geraniol,66,no_change
+p-Cymene,p-cymene,Limonene,50,Limonene,50,no_change
+Damascenone,damascenone,Synthetic musk,66,Synthetic musk,66,no_change
+Geranium Oil Egypt,geranium oil egypt,Geraniol,61,Geraniol,61,no_change
+Ginger Oil CO2,ginger oil co2,Vetiver oil,56,Vetiver oil,56,no_change
+Grapefruit Oil,grapefruit oil,Geraniol,54,Geraniol,54,no_change
+Herbac 10% DPG,herbac % dpg,Citral,38,Citral,44,improved
+Herbanate,herbanate,Citral,58,Citral,58,no_change
+Hercolyn D,hercolyn d,Dihydromyrcenol,60,Dihydromyrcenol,60,no_change
+Isobutylquinoline 10% DPG,isobutylquinoline % dpg,Linalool,42,Isoeugenol,45,improved
+Jacinth Body,jacinth body,Benzyl acetate,42,Benzyl acetate,42,no_change
+Labdanum Absolute 50% DEP,labdanum absolute % dep,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Lemon Oil ,lemon oil,Cedarwood oil,54,Cedarwood oil,54,no_change
+Macrolide,macrolide,Galaxolide,63,Galaxolide,63,no_change
+Magnolan,magnolan,Eugenol,53,Eugenol,53,no_change
+Mandarin Oil Green,mandarin oil green,Geraniol,53,Geraniol,53,no_change
+Mayol,mayol,Dihydromyrcenol,53,Dihydromyrcenol,53,no_change
+Neo Heliopan AV,neo heliopan av,Hedione,54,Hedione,54,no_change
+Caryophyllene Oxide,caryophyllene oxide,Hydroxyisohexyl 3-cyclohexene carboxaldehyde,47,Hydroxyisohexyl 3-cyclohexene carboxaldehyde,47,no_change
+Rose Absolute Bulgaria 10% DEP,rose absolute bulgaria % dep,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Rosemary Oil,rosemary oil,Cedarwood oil,56,Cedarwood oil,56,no_change
+Clary Sage Oil France,clary sage oil france,Ambrette seed oil,52,Ambrette seed oil,52,no_change
+Triplal 10% DPG,triplal % dpg,Citral,45,Citral,52,improved
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Helional,helional,Hedione,66,Hedione,66,no_change
+Isoraldeine 95,isoraldeine,Anisaldehyde,53,Anisaldehyde,60,improved
+Cis-3-Hexenyl Salicylate,cis--hexenyl salicylate,Benzyl acetate,45,Benzyl acetate,47,improved
+Bacdanol,bacdanol,Geraniol,50,Geraniol,50,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Cedramber,cedramber,Cashmeran,55,Cashmeran,55,no_change
+Lemon Oil Italy,lemon oil italy,Linalool,52,Linalool,52,no_change
+Phenyl Hexanol,phenyl hexanol,Benzyl alcohol,57,Benzyl alcohol,57,no_change
+Karanal,karanal,Citral,66,Citral,66,no_change
+Musk C14,musk c14,Musk ketone,66,Musk ketone,66,no_change
+Olibanum Oil,olibanum oil,Patchouli oil,56,Patchouli oil,56,no_change
+Nutmeg Oil Safrole Free,nutmeg oil safrole free,Ambrette seed oil,55,Ambrette seed oil,55,no_change
+Ambrettolide,ambrettolide,Ambrette seed oil,68,Ambrette seed oil,68,no_change
+Ginger Oil,ginger oil,Nerol,66,Nerol,66,no_change
+Geranium Oil Egypt,geranium oil egypt,Geraniol,61,Geraniol,61,no_change
+Heliotropin,heliotropin,Hedione,55,Hedione,55,no_change
+Dynascone Pure,dynascone pure,Hedione,48,Hedione,48,no_change
+Camphene,camphene,Cashmeran,58,Cashmeran,58,no_change
+Caryophyllene Pure,caryophyllene pure,Methyl cedryl ketone,47,Methyl cedryl ketone,47,no_change
+Ethyl Phenylacetate,ethyl phenylacetate,Ethyl vanillin,52,Ethyl vanillin,52,no_change
+Javanol,javanol,Geraniol,53,Geraniol,53,no_change
+Alpha Pinene,alpha pinene,Limonene,60,Limonene,60,no_change
+Ethyl Salicylate,ethyl salicylate,Ethyl vanillin,60,Ethyl vanillin,60,no_change
+Rose Oxide,rose oxide,Iso E Super,47,Iso E Super,47,no_change
+Estragole 10% DPG,estragole % dpg,Geraniol,50,Geraniol,57,improved
+Alpha Terpineol Pure,alpha terpineol pure,Alpha-isomethyl ionone,52,Alpha-isomethyl ionone,52,no_change
+Red Berries SFE,red berries sfe,Iso E Super,46,Iso E Super,46,no_change
+Neofolione,neofolione,Hedione,58,Hedione,58,no_change
+Eucalyptus Globulus 80–85% Oil,eucalyptus globulus –% oil,Patchouli oil,42,Patchouli oil,50,improved
+Delta-Carene,delta-carene,Methyl cedryl ketone,50,Methyl cedryl ketone,50,no_change
+Ligustral Triplal,ligustral triplal,Lilial,52,Lilial,52,no_change
+Polysantol,polysantol,Lilial,53,Lilial,53,no_change
+Borneol Crystal,borneol crystal,Cinnamyl alcohol,45,Cinnamyl alcohol,45,no_change
+Cis-3-Hexenyl Acetate,cis--hexenyl acetate,Benzyl acetate,68,Benzyl acetate,72,improved
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Vertofix,vertofix,Vetiver oil,53,Vetiver oil,53,no_change
+Bergamot Oil Bergaptene Free,bergamot oil bergaptene free,Ambrette seed oil,57,Ambrette seed oil,57,no_change
+Isoraldeine 70,isoraldeine,Anisaldehyde,53,Anisaldehyde,60,improved
+Vetiveryl Acetate Haiti,vetiveryl acetate haiti,Benzyl acetate,66,Benzyl acetate,66,no_change
+Pyranol (Florol),pyranol florol,Anisyl alcohol,57,Anisyl alcohol,57,no_change
+Damascone Alpha,damascone alpha,Lactones (gamma),57,Lactones (gamma),57,no_change
+Hexyl Cinnamic Aldehyde,hexyl cinnamic aldehyde,Cinnamyl alcohol,61,Cinnamyl alcohol,61,no_change
+Javanol,javanol,Geraniol,53,Geraniol,53,no_change
+Tonalid Tetralin,tonalid tetralin,Linalyl acetate,51,Linalyl acetate,51,no_change
+Mandarin Oil Green,mandarin oil green,Geraniol,53,Geraniol,53,no_change
+Olibanum Oil,olibanum oil,Patchouli oil,56,Patchouli oil,56,no_change
+Cyclamen Aldehyde,cyclamen aldehyde,Anisaldehyde,55,Anisaldehyde,55,no_change
+Irone Alpha,irone alpha,Alpha-isomethyl ionone,62,Alpha-isomethyl ionone,62,no_change
+Veramoss,veramoss,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Ginger Oil,ginger oil,Nerol,66,Nerol,66,no_change
+Ethylene Brassylate ,ethylene brassylate,Methyl anthranilate,63,Methyl anthranilate,63,no_change
+Caryophyllene Pure,caryophyllene pure,Methyl cedryl ketone,47,Methyl cedryl ketone,47,no_change
+Bourgeonal,bourgeonal,Isoeugenol,60,Isoeugenol,60,no_change
+Mayol,mayol,Dihydromyrcenol,53,Dihydromyrcenol,53,no_change
+Geranium Oil China,geranium oil china,Geraniol,61,Geraniol,61,no_change
+Diphenyl Oxide 10% DPG,diphenyl oxide % dpg,Linalyl propionate,46,Linalyl propionate,50,improved
+Cinnamic Aldehyde 10% DPG,cinnamic aldehyde % dpg,Cinnamyl alcohol,50,Cinnamyl alcohol,54,improved
+Cis Jasmon,cis jasmon,Cashmeran,52,Cashmeran,52,no_change
+Eucalyptus Globulus Oil,eucalyptus globulus oil,Patchouli oil,50,Patchouli oil,50,no_change
+Alpha Terpineol Pure,alpha terpineol pure,Alpha-isomethyl ionone,52,Alpha-isomethyl ionone,52,no_change
+Cedramber,cedramber,Cashmeran,55,Cashmeran,55,no_change
+Ylang Oil,ylang oil,Sandalwood oil,52,Sandalwood oil,52,no_change
+Rose Oxide,rose oxide,Iso E Super,47,Iso E Super,47,no_change
+Nagarmotha Oil,nagarmotha oil,Cedarwood oil,51,Cedarwood oil,51,no_change
+Civetone,civetone,Citronellol,63,Citronellol,63,no_change
+Damascone Beta,damascone beta,Synthetic musk,57,Synthetic musk,57,no_change
+Dimetol,dimetol,Dihydromyrcenol,58,Dihydromyrcenol,58,no_change
+Methyl Heptyne Carbonate (Folione),methyl heptyne carbonate folione,Methyl ionone,63,Methyl ionone,63,no_change
+Ambrettolide,ambrettolide,Ambrette seed oil,68,Ambrette seed oil,68,no_change
+Phenyl Acetaldehyde Dimethyl Acetal,phenyl acetaldehyde dimethyl acetal,Linalool,53,Linalool,53,no_change
+Methyl Heptenone Pure,methyl heptenone pure,Methyl ionone,64,Methyl ionone,64,no_change
+Methyl Paracresol (Para Cresyl Methyl Ether),methyl paracresol para cresyl methyl ether,Methyl ionone,63,Methyl ionone,63,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Ethylene Brassylate,ethylene brassylate,Methyl anthranilate,63,Methyl anthranilate,63,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Neo Heliopan AV,neo heliopan av,Hedione,54,Hedione,54,no_change
+Helvetolide,helvetolide,Galaxolide,57,Galaxolide,57,no_change
+Triethyl Citrate,triethyl citrate,Citronellyl acetate,62,Citronellyl acetate,62,no_change
+Muscenone Delta,muscenone delta,Synthetic musk,63,Synthetic musk,63,no_change
+Phenylethyl Alcohol 50% DEP,phenylethyl alcohol % dep,Anisyl alcohol,66,Anisyl alcohol,66,no_change
+Dihydroionone Beta,dihydroionone beta,Dihydromyrcenol,54,Dihydromyrcenol,54,no_change
+Benzoic Aldehyde 10% DEP,benzoic aldehyde % dep,Anisaldehyde,45,Anisaldehyde,50,improved
+Cis-3-Hexenyl Salicylate,cis--hexenyl salicylate,Benzyl acetate,45,Benzyl acetate,47,improved
+Helional,helional,Hedione,66,Hedione,66,no_change
+Isoraldeine 70,isoraldeine,Anisaldehyde,53,Anisaldehyde,60,improved
+Mandarin Oil Green Italy,mandarin oil green italy,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Isobornylcyclohexanol,isobornylcyclohexanol,Isoeugenol,45,Isoeugenol,45,no_change
+Cyclamen Aldehyde,cyclamen aldehyde,Anisaldehyde,55,Anisaldehyde,55,no_change
+Orivone,orivone,Ionone,61,Ionone,61,no_change
+Osyrol,osyrol,Lilial,54,Lilial,54,no_change
+Cis-3-Hexenyl Acetate 10% DPG,cis--hexenyl acetate % dpg,Benzyl acetate,66,Benzyl acetate,66,no_change
+Cis-3-Hexenyl Isobutyrate,cis--hexenyl isobutyrate,Linalyl propionate,46,Linalyl propionate,48,improved
+Sandranol,sandranol,Sandalore,66,Sandalore,66,no_change
+Amarocit 10% DPG,amarocit % dpg,Ambrette seed oil,43,Ambrette seed oil,48,improved
+BHT,bht,Benzyl acetate,31,Benzyl acetate,31,no_change
+Heliotropin 10% DPG,heliotropin % dpg,Hedione,40,Hedione,45,improved
+Neryl Acetate 10% DPG,neryl acetate % dpg,Benzyl acetate,66,Benzyl acetate,70,improved
+Indole 10% DPG,indole % dpg,Ionone,42,Ionone,50,improved
+Pinene Beta,pinene beta,Limonene,52,Limonene,52,no_change
+Polysantol,polysantol,Lilial,53,Lilial,53,no_change
+Vertofix Coeur,vertofix coeur,Vetiver oil,48,Vetiver oil,48,no_change
+Orange Oil Brazil,orange oil brazil,Ambrette seed oil,47,Ambrette seed oil,47,no_change
+Aldehyde C-14,aldehyde c-,Anisaldehyde,64,Anisaldehyde,72,improved
+"Nonadienol-2,6-Trans,Cis 10% DPG","nonadienol--trans,cis % dpg",Geraniol,59,Geraniol,46,no_change
+Orange Terpenes,orange terpenes,Limonene,43,Limonene,43,no_change
+Triplal,triplal,Citral,61,Citral,61,no_change
+Agrumex,agrumex,Ambroxan,40,Ambroxan,40,no_change
+Damascenone Beta,damascenone beta,Synthetic musk,52,Synthetic musk,52,no_change
+Macrolide,macrolide,Galaxolide,63,Galaxolide,63,no_change
+Manzanate 10% DPG,manzanate % dpg,Benzyl acetate,43,Benzyl acetate,48,improved
+p-Cresol Methyl Ether 10% DPG,p-cresol methyl ether % dpg,Methyl ionone,63,Methyl ionone,63,no_change
+Methyl Benzoate 10% DPG,methyl benzoate % dpg,Methyl ionone,63,Methyl ionone,63,no_change
+Floralozone,floralozone,Linalool,52,Linalool,52,no_change
+Liffarome,liffarome,Limonene,47,Limonene,47,no_change
+Terpineol Gamma,terpineol gamma,Lactones (gamma),64,Lactones (gamma),64,no_change
+Violet Leaf Abs Egypt,violet leaf abs egypt,Ambrette seed oil,47,Ambrette seed oil,47,no_change
+Anethole,anethole,Nerol,61,Nerol,61,no_change
+Anisic Aldehyde,anisic aldehyde,Anisaldehyde,59,Anisaldehyde,59,no_change
+Ambrinol S,ambrinol s,Ambrette seed oil,59,Ambrette seed oil,59,no_change
+p-Cymene,p-cymene,Limonene,50,Limonene,50,no_change
+Pinene Alpha,pinene alpha,Limonene,60,Limonene,60,no_change
+Zenolide,zenolide,Galaxolide,55,Galaxolide,55,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Bornyl Acetate 10% DPG,bornyl acetate % dpg,Benzyl acetate,68,Benzyl acetate,75,improved
+Ethyl Acetate 10% DEP,ethyl acetate % dep,Benzyl acetate,66,Benzyl acetate,70,improved
+Octyl Acetate 10% DPG,octyl acetate % dpg,Benzyl acetate,66,Isoamyl acetate,68,improved
+Allyl Amyl Glycolate 10% DPG,allyl amyl glycolate % dpg,Eugenol,48,Linalyl propionate,47,no_change
+Ambrettolide,ambrettolide,Ambrette seed oil,68,Ambrette seed oil,68,no_change
+Bergamot Oil Italy,bergamot oil italy,Linalyl butyrate,58,Linalyl butyrate,58,no_change
+Borneol Crist. 10% DPG,borneol crist. % dpg,Ambrette seed oil,43,Ambrette seed oil,47,improved
+Cardamom Oil Guatemala,cardamom oil guatemala,Lactones (gamma),46,Lactones (gamma),46,no_change
+Caryphyllene Rect.,caryphyllene rect.,Methyl cedryl ketone,54,Methyl cedryl ketone,54,no_change
+Cimene Para,cimene para,Cinnamal,52,Cinnamal,52,no_change
+Cinnamon Leaf Oil 10% DPG,cinnamon leaf oil % dpg,Cinnamal,50,Cinnamal,55,improved
+Cumin Oil 10% DPG,cumin oil % dpg,Ambrette seed oil,48,Patchouli oil,53,improved
+D.P.G.,d.p.g.,Iso E Super,37,Iso E Super,37,no_change
+Damascone Alpha,damascone alpha,Lactones (gamma),57,Lactones (gamma),57,no_change
+Evernyl,evernyl,Eugenol,57,Eugenol,57,no_change
+Floralozone 10% DPG,floralozone % dpg,Lactones (gamma),45,Lactones (gamma),50,improved
+Helional,helional,Hedione,66,Hedione,66,no_change
+Heliotropine 1% DPG,heliotropine % dpg,Hedione,48,Hedione,52,improved
+Hivernal Neo 10% DPG,hivernal neo % dpg,Citral,44,Citral,50,improved
+Iris Concrete,iris concrete,Isoamyl acetate,50,Isoamyl acetate,50,no_change
+Isoraldeine 95,isoraldeine,Anisaldehyde,53,Anisaldehyde,60,improved
+Lemon Oil Italy,lemon oil italy,Linalool,52,Linalool,52,no_change
+Litsea Cubeba Oil,litsea cubeba oil,Patchouli oil,53,Patchouli oil,53,no_change
+Macrolide,macrolide,Galaxolide,63,Galaxolide,63,no_change
+Mandarin Oil Italy,mandarin oil italy,Sandalwood oil,50,Sandalwood oil,50,no_change
+Melonal,melonal,Citral,53,Citral,53,no_change
+Methyl Heptenone 10% DPG,methyl heptenone % dpg,Methyl cedryl ketone,65,Methyl cedryl ketone,70,improved
+Methylionone Alpha,methylionone alpha,Alpha-isomethyl ionone,60,Alpha-isomethyl ionone,60,no_change
+Mircene,mircene,Dihydromyrcenol,58,Dihydromyrcenol,58,no_change
+Isopropyl Myristate,isopropyl myristate,Linalyl propionate,48,Linalyl propionate,48,no_change
+Norlimbanol,norlimbanol,Geraniol,52,Geraniol,52,no_change
+Octincarbonate Methyl 10% DPG,octincarbonate methyl % dpg,Methyl ionone,63,Methyl ionone,63,no_change
+Orange Oil Brazil,orange oil brazil,Ambrette seed oil,47,Ambrette seed oil,47,no_change
+Rose Oxide L 1% DPG,rose oxide l % dpg,Linalool,43,Galaxolide,46,improved
+Peppermint Oil 10% DEP,peppermint oil % dep,Iso E Super,43,Iso E Super,48,improved
+Pinene Alpha,pinene alpha,Limonene,60,Limonene,60,no_change
+Pinene Beta,pinene beta,Limonene,52,Limonene,52,no_change
+Polysantol,polysantol,Lilial,53,Lilial,53,no_change
+Rosemary Oil,rosemary oil,Cedarwood oil,56,Cedarwood oil,56,no_change
+Salicylate Hexenyl Cis-3,salicylate hexenyl cis-,Benzyl acetate,45,Benzyl acetate,47,improved
+Terpineol Alpha 10% DPG,terpineol alpha % dpg,Alpha-isomethyl ionone,50,Alpha-isomethyl ionone,53,improved
+Tonalide,tonalide,Galaxolide,55,Galaxolide,55,no_change
+Veloutone 10% DEP,veloutone % dep,Limonene,48,Limonene,54,improved
+Vertofix Coeur,vertofix coeur,Vetiver oil,48,Vetiver oil,48,no_change
+Total,total,Citral,54,Citral,54,no_change
+PRODUCT NAME,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Bergamote oil,bergamote oil,Vetiver oil,58,Vetiver oil,58,no_change
+Lemon oil,lemon oil,Cedarwood oil,54,Cedarwood oil,54,no_change
+DEP,dep,Hedione,40,Hedione,40,no_change
+Mandarine oil,mandarine oil,Sandalwood oil,59,Sandalwood oil,59,no_change
+Benzoin resinoid,benzoin resinoid,Benzyl acetate,50,Benzyl acetate,50,no_change
+Lavander oil 40%,lavander oil %,Vetiver oil,53,Vetiver oil,60,improved
+Orange oil,orange oil,Ionone,50,Ionone,50,no_change
+Iralia,iralia,Citral,66,Citral,66,no_change
+Coroliane (DL),coroliane dl,Anisyl alcohol,53,Anisyl alcohol,53,no_change
+Tonka beans Absolute,tonka beans absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Estragon,estragon,Citral,50,Citral,50,no_change
+Cardamome oil,cardamome oil,Cedarwood oil,61,Cedarwood oil,61,no_change
+Ylang oil,ylang oil,Sandalwood oil,52,Sandalwood oil,52,no_change
+Vanilla Absolute,vanilla absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Jasmin Absolute type,jasmin absolute,Oakmoss absolute,66,Oakmoss absolute,70,improved
+Styrax oil,styrax oil,Vetiver oil,57,Vetiver oil,57,no_change
+Rose de Mai Absolute type,rose de mai absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Olibanol (Robertet),olibanol robertet,Linalyl propionate,51,Linalyl propionate,51,no_change
+Fleur d'Oranger Absolute,fleur d'oranger absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Persicol (or Aldehyde C14),persicol or aldehyde c14,Hydroxyisohexyl 3-cyclohexene carboxaldehyde,47,Hydroxyisohexyl 3-cyclohexene carboxaldehyde,47,no_change
+Civettone,civettone,Citronellol,60,Citronellol,60,no_change
+Melisse oil,melisse oil,Vetiver oil,63,Vetiver oil,63,no_change
+TOTAL,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Bergamot Oil,bergamot oil,Cedarwood oil,56,Cedarwood oil,56,no_change
+Lemon Oil,lemon oil,Cedarwood oil,54,Cedarwood oil,54,no_change
+Clary Sage Oil,clary sage oil,Ambrette seed oil,58,Ambrette seed oil,58,no_change
+Lavandin Super Oil,lavandin super oil,Iso E Super,62,Iso E Super,62,no_change
+Galbanum Oil 10% DEP,galbanum oil % dep,Patchouli oil,43,Patchouli oil,48,improved
+Petitgrain Oil Paraguay,petitgrain oil paraguay,Vetiver oil,47,Vetiver oil,47,no_change
+Geranium Oil Egypt,geranium oil egypt,Geraniol,61,Geraniol,61,no_change
+DEP,dep,Hedione,40,Hedione,40,no_change
+Coriander Oil,coriander oil,Vetiver oil,58,Vetiver oil,58,no_change
+Orange Oil,orange oil,Ionone,50,Ionone,50,no_change
+Sandela,sandela,Sandalore,62,Sandalore,62,no_change
+Ambrogene Givaudan Roure Base / Grisambrene,ambrogene givaudan roure base / grisambrene,Ambrette seed oil,41,Ambrette seed oil,41,no_change
+Vetyvenal,vetyvenal,Vetiver oil,62,Vetiver oil,62,no_change
+Costus Oliffac 10% DEP,costus oliffac % dep,Linalyl acetate,38,Linalyl acetate,42,improved
+Kephalis,kephalis,Patchouli oil,47,Patchouli oil,47,no_change
+TOTAL,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Osyrol,osyrol,Lilial,54,Lilial,54,no_change
+Ethylene Brassylate,ethylene brassylate,Methyl anthranilate,63,Methyl anthranilate,63,no_change
+Polysantol,polysantol,Lilial,53,Lilial,53,no_change
+Isobornyl Cyclohexanol,isobornyl cyclohexanol,Anisyl alcohol,55,Anisyl alcohol,55,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Precyclemone B,precyclemone b,Benzyl acetate,46,Benzyl acetate,46,no_change
+Sweet Orange Oil Brazil,sweet orange oil brazil,Ambrette seed oil,55,Ambrette seed oil,55,no_change
+Bergamot Oil Italy,bergamot oil italy,Linalyl butyrate,58,Linalyl butyrate,58,no_change
+Styrax Resinoid,styrax resinoid,Iso E Super,46,Iso E Super,46,no_change
+Isoraldeine 95,isoraldeine,Anisaldehyde,53,Anisaldehyde,60,improved
+Gurjun Balsam Oil,gurjun balsam oil,Sandalwood oil,45,Sandalwood oil,45,no_change
+Muscenone Delta,muscenone delta,Synthetic musk,63,Synthetic musk,63,no_change
+Elemi Oil,elemi oil,Vetiver oil,60,Vetiver oil,60,no_change
+Mandarin Oil Italy,mandarin oil italy,Sandalwood oil,50,Sandalwood oil,50,no_change
+Alpha Terpineol 10% DPG,alpha terpineol % dpg,Alpha-isomethyl ionone,50,Alpha-isomethyl ionone,53,improved
+Safraleine,safraleine,Sandalore,52,Sandalore,52,no_change
+Hercolyn D,hercolyn d,Dihydromyrcenol,60,Dihydromyrcenol,60,no_change
+Geranyl Acetate 10% DPG,geranyl acetate % dpg,Benzyl acetate,66,Benzyl acetate,72,improved
+Norlimbanol,norlimbanol,Geraniol,52,Geraniol,52,no_change
+Anisic Aldehyde 10% DPG,anisic aldehyde % dpg,Anisaldehyde,47,Anisaldehyde,51,improved
+Alpha Pinene,alpha pinene,Limonene,60,Limonene,60,no_change
+Cistus Oil,cistus oil,Ambrette seed oil,59,Ambrette seed oil,59,no_change
+DMBCA,dmbca,Ambroxan,46,Ambroxan,46,no_change
+p-Cymene,p-cymene,Limonene,50,Limonene,50,no_change
+Cardamom Oil Guatemala,cardamom oil guatemala,Lactones (gamma),46,Lactones (gamma),46,no_change
+Aldehyde C-16 10% DPG,aldehyde c- % dpg,Anisaldehyde,50,Anisaldehyde,61,improved
+Cypriol Oil,cypriol oil,Cedarwood oil,58,Cedarwood oil,58,no_change
+Myrrh Oil,myrrh oil,Dihydromyrcenol,52,Dihydromyrcenol,52,no_change
+Triethyl Citrate,triethyl citrate,Citronellyl acetate,62,Citronellyl acetate,62,no_change
+Triplal,triplal,Citral,61,Citral,61,no_change
+Orris Concrete,orris concrete,Ambrette seed oil,51,Ambrette seed oil,51,no_change
+Birch Tar 1% DPG,birch tar % dpg,Iso E Super,38,Ambrette seed oil,33,no_change
+Benzaldehyde 10% DPG,benzaldehyde % dpg,Anisaldehyde,58,Anisaldehyde,64,improved
+Benzyl Acetone 10% DPG,benzyl acetone % dpg,Benzyl acetate,68,Benzyl acetate,75,improved
+Tree Moss Abs,tree moss abs,Oakmoss absolute,55,Oakmoss absolute,55,no_change
+White Thyme Oil 10% DPG,white thyme oil % dpg,Patchouli oil,45,Patchouli oil,50,improved
+Cinnamon Bark Oil 10% DPG,cinnamon bark oil % dpg,Sandalwood oil,47,Sandalwood oil,51,improved
+Bitter Fennel Oil 10% DPG,bitter fennel oil % dpg,Ambrette seed oil,53,Ambrette seed oil,57,improved
+Opoponax Oil,opoponax oil,Linalyl propionate,60,Linalyl propionate,60,no_change
+Octyl Acetate 10% DPG,octyl acetate % dpg,Benzyl acetate,66,Isoamyl acetate,68,improved
+Phenethyl Alcohol 10% DPG,phenethyl alcohol % dpg,Anisyl alcohol,66,Benzyl alcohol,68,improved
+"2,6-Dimethyl Phenol",-dimethyl phenol,Linalool,68,Linalool,69,improved
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Veloutone,veloutone,Ionone,53,Ionone,53,no_change
+Jatamansi Oil,jatamansi oil,Patchouli oil,53,Patchouli oil,53,no_change
+Cedramber,cedramber,Cashmeran,55,Cashmeran,55,no_change
+Pelargol,pelargol,Nerol,61,Nerol,61,no_change
+Isolongifolene,isolongifolene,Ionone,60,Ionone,60,no_change
+Dihydro Ambrate,dihydro ambrate,Ambrette seed oil,56,Ambrette seed oil,56,no_change
+Valeriane Oil 1% DPG,valeriane oil % dpg,Vetiver oil,53,Vetiver oil,57,improved
+Alpha Ambrinol,alpha ambrinol,Alpha-isomethyl ionone,55,Alpha-isomethyl ionone,55,no_change
+Indolarome 10% DPG,indolarome % dpg,Dihydromyrcenol,43,Dihydromyrcenol,48,improved
+Benzylacetone,benzylacetone,Benzyl acetate,68,Benzyl acetate,68,no_change
+Civettone,civettone,Citronellol,60,Citronellol,60,no_change
+Ethyl Maltol,ethyl maltol,Ethyl vanillin,69,Ethyl vanillin,69,no_change
+Safraleine,safraleine,Sandalore,52,Sandalore,52,no_change
+Ambrocenide,ambrocenide,Ambroxan,63,Ambroxan,63,no_change
+Calone 1951,calone,Synthetic musk,44,Synthetic musk,61,improved
+Olibanum Oil,olibanum oil,Patchouli oil,56,Patchouli oil,56,no_change
+Butyl Quinoline Secondary,butyl quinoline secondary,Linalyl butyrate,48,Linalyl butyrate,48,no_change
+Muscenone Delta,muscenone delta,Synthetic musk,63,Synthetic musk,63,no_change
+Oud 10760 E Firmenich,oud e firmenich,Linalool,44,Geraniol,43,no_change
+Macrolide Supra Exaltolide,macrolide supra exaltolide,Galaxolide,44,Galaxolide,44,no_change
+Ginger Oil,ginger oil,Nerol,66,Nerol,66,no_change
+Polysantol,polysantol,Lilial,53,Lilial,53,no_change
+Cyclamen Aldehyde,cyclamen aldehyde,Anisaldehyde,55,Anisaldehyde,55,no_change
+Ethylene Brassylate,ethylene brassylate,Methyl anthranilate,63,Methyl anthranilate,63,no_change
+Frambinone Methyl Ether (Anisyl Acetone),frambinone methyl ether anisyl acetone,Methyl ionone,63,Methyl ionone,63,no_change
+Cis-3-Hexenyl Salicylate,cis--hexenyl salicylate,Benzyl acetate,45,Benzyl acetate,47,improved
+Gurjun Balsam Oil,gurjun balsam oil,Sandalwood oil,45,Sandalwood oil,45,no_change
+Magnolan,magnolan,Eugenol,53,Eugenol,53,no_change
+Coranol ,coranol,Geraniol,66,Geraniol,66,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Nagarmotha Oil,nagarmotha oil,Cedarwood oil,51,Cedarwood oil,51,no_change
+Amyris Oil,amyris oil,Ambrette seed oil,59,Ambrette seed oil,59,no_change
+Hexyl Cinnamic Aldehyde,hexyl cinnamic aldehyde,Cinnamyl alcohol,61,Cinnamyl alcohol,61,no_change
+Ambrettolide,ambrettolide,Ambrette seed oil,68,Ambrette seed oil,68,no_change
+Habanolide Globalide,habanolide globalide,Galaxolide,60,Galaxolide,60,no_change
+Helvetolide Pur,helvetolide pur,Vetiver oil,54,Vetiver oil,54,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Bacdanol,bacdanol,Geraniol,50,Geraniol,50,no_change
+Muscenone Delta,muscenone delta,Synthetic musk,63,Synthetic musk,63,no_change
+Polysantol,polysantol,Lilial,53,Lilial,53,no_change
+Javanol,javanol,Geraniol,53,Geraniol,53,no_change
+Isophytol,isophytol,Isoeugenol,52,Isoeugenol,52,no_change
+Osyrol,osyrol,Lilial,54,Lilial,54,no_change
+Florol,florol,Linalool,57,Linalool,57,no_change
+Romanone Extra Pur ,romanone extra pur,Linalyl propionate,44,Linalyl propionate,44,no_change
+Ambrettolide,ambrettolide,Ambrette seed oil,68,Ambrette seed oil,68,no_change
+Cis-3 Hexenyl Salicylate,cis- hexenyl salicylate,Benzyl acetate,45,Benzyl acetate,47,improved
+Indole Pur,indole pur,Ionone,50,Ionone,50,no_change
+Undecavertol,undecavertol,Nerol,58,Nerol,58,no_change
+Vertofix,vertofix,Vetiver oil,53,Vetiver oil,53,no_change
+Cis-3 Hexenyl Benzoate,cis- hexenyl benzoate,Benzyl acetate,50,Benzyl acetate,52,improved
+Myrrh Oil,myrrh oil,Dihydromyrcenol,52,Dihydromyrcenol,52,no_change
+Phenyl Hexanol,phenyl hexanol,Benzyl alcohol,57,Benzyl alcohol,57,no_change
+Cis-3-Hexenol,cis--hexenol,Isoeugenol,60,Isoeugenol,66,improved
+Benzaldehyde 10% DPG,benzaldehyde % dpg,Anisaldehyde,58,Anisaldehyde,64,improved
+Cis Jasmon,cis jasmon,Cashmeran,52,Cashmeran,52,no_change
+Ginger Oil,ginger oil,Nerol,66,Nerol,66,no_change
+Helional,helional,Hedione,66,Hedione,66,no_change
+Methyl Benzoate 10% DPG,methyl benzoate % dpg,Methyl ionone,63,Methyl ionone,63,no_change
+Terpineol Extra,terpineol extra,Linalyl acetate,55,Linalyl acetate,55,no_change
+Paracresol,paracresol,Patchouli oil,52,Patchouli oil,52,no_change
+Cis-3 Hexenyl Acetate,cis- hexenyl acetate,Benzyl acetate,68,Benzyl acetate,72,improved
+Nerolin Bromelia,nerolin bromelia,Coumarin,50,Coumarin,50,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Vertofix,vertofix,Vetiver oil,53,Vetiver oil,53,no_change
+Phenylethyl Alcohol Natural,phenylethyl alcohol,Anisyl alcohol,66,Benzyl alcohol,72,improved
+Helvetolide,helvetolide,Galaxolide,57,Galaxolide,57,no_change
+Caryophyllene Acetate,caryophyllene acetate,Benzyl acetate,66,Benzyl acetate,66,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Olibanum Oil,olibanum oil,Patchouli oil,56,Patchouli oil,56,no_change
+Amber Core,amber core,Ambroxan,55,Ambroxan,55,no_change
+Trimofix O,trimofix o,Patchouli oil,43,Patchouli oil,43,no_change
+Myrrh Oil,myrrh oil,Dihydromyrcenol,52,Dihydromyrcenol,52,no_change
+Rose Oil Bulgaria,rose oil bulgaria,Ambrette seed oil,52,Ambrette seed oil,52,no_change
+Elemi Oil,elemi oil,Vetiver oil,60,Vetiver oil,60,no_change
+Heliotropin,heliotropin,Hedione,55,Hedione,55,no_change
+Peonile,peonile,Hedione,57,Hedione,57,no_change
+Copaiba Oil,copaiba oil,Patchouli oil,58,Patchouli oil,58,no_change
+Geranium Oil Egypt,geranium oil egypt,Geraniol,61,Geraniol,61,no_change
+Damascenone,damascenone,Synthetic musk,66,Synthetic musk,66,no_change
+Ambrocenide Crystals,ambrocenide crystals,Ambrette seed oil,48,Ambrette seed oil,48,no_change
+Florol,florol,Linalool,57,Linalool,57,no_change
+Pink Pepper Oil,pink pepper oil,Vetiver oil,53,Vetiver oil,53,no_change
+Cis-3-Hexenyl Salicylate,cis--hexenyl salicylate,Benzyl acetate,45,Benzyl acetate,47,improved
+Aldehyde C-12 MNA,aldehyde c- mna,Anisaldehyde,55,Anisaldehyde,61,improved
+Methyl Cyclogeranate,methyl cyclogeranate,Methyl anthranilate,66,Methyl anthranilate,66,no_change
+Pelargol,pelargol,Nerol,61,Nerol,61,no_change
+Rose Oxide,rose oxide,Iso E Super,47,Iso E Super,47,no_change
+Myrtle Oil,myrtle oil,Dihydromyrcenol,60,Dihydromyrcenol,60,no_change
+Undecavertol,undecavertol,Nerol,58,Nerol,58,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Ambrocenide Crystals,ambrocenide crystals,Ambrette seed oil,48,Ambrette seed oil,48,no_change
+Amyris Oil,amyris oil,Ambrette seed oil,59,Ambrette seed oil,59,no_change
+Anethole,anethole,Nerol,61,Nerol,61,no_change
+Anisic Aldehyde,anisic aldehyde,Anisaldehyde,59,Anisaldehyde,59,no_change
+Basil Oil,basil oil,Patchouli oil,54,Patchouli oil,54,no_change
+Black Pepper Oil,black pepper oil,Ambrette seed oil,54,Ambrette seed oil,54,no_change
+Calone 1951,calone,Synthetic musk,44,Synthetic musk,61,improved
+Canthoxal,canthoxal,Patchouli oil,55,Patchouli oil,55,no_change
+Caryophyllene Rect.,caryophyllene rect.,Methyl cedryl ketone,52,Methyl cedryl ketone,52,no_change
+Cis-3-Hexenol,cis--hexenol,Isoeugenol,60,Isoeugenol,66,improved
+Cis-3-Hexenyl Salicylate,cis--hexenyl salicylate,Benzyl acetate,45,Benzyl acetate,47,improved
+Cosmone,cosmone,Ionone,61,Ionone,61,no_change
+Curgix,curgix,Coumarin,57,Coumarin,57,no_change
+Davana Oil,davana oil,Sandalwood oil,58,Sandalwood oil,58,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+DMBCB (Dimethylbenzyl Carbinyl Butyrate),dmbcb dimethylbenzyl carbinyl butyrate,Linalyl butyrate,66,Linalyl butyrate,66,no_change
+Ethyl Salicylate,ethyl salicylate,Ethyl vanillin,60,Ethyl vanillin,60,no_change
+Ethylene Brassylate,ethylene brassylate,Methyl anthranilate,63,Methyl anthranilate,63,no_change
+Eucalyptus Globulus Oil,eucalyptus globulus oil,Patchouli oil,50,Patchouli oil,50,no_change
+Helvetolide,helvetolide,Galaxolide,57,Galaxolide,57,no_change
+Nagarmotha Oil (Cypriol),nagarmotha oil cypriol,Cinnamal,46,Cinnamal,46,no_change
+Nootkatone Crystals,nootkatone crystals,Methyl cedryl ketone,51,Methyl cedryl ketone,51,no_change
+Nutmeg Oil,nutmeg oil,Vetiver oil,57,Vetiver oil,57,no_change
+Phenoxyethanol,phenoxyethanol,Benzyl acetate,60,Benzyl acetate,60,no_change
+Phenyl Hexanol,phenyl hexanol,Benzyl alcohol,57,Benzyl alcohol,57,no_change
+Pine Needle Oil Siberia,pine needle oil siberia,Vetiver oil,47,Vetiver oil,47,no_change
+Pink Pepper CO2,pink pepper co2,Linalyl acetate,44,Linalyl acetate,44,no_change
+Precyclemone B,precyclemone b,Benzyl acetate,46,Benzyl acetate,46,no_change
+Seaweed Absolute,seaweed absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Veramoss,veramoss,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Vetiveryl Acetate Haiti,vetiveryl acetate haiti,Benzyl acetate,66,Benzyl acetate,66,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Helvetolide,helvetolide,Galaxolide,57,Galaxolide,57,no_change
+Magnolan,magnolan,Eugenol,53,Eugenol,53,no_change
+Bergamot Oil Terpeneless,bergamot oil terpeneless,Ambrette seed oil,53,Ambrette seed oil,53,no_change
+Lemon Oil,lemon oil,Cedarwood oil,54,Cedarwood oil,54,no_change
+Kephalis,kephalis,Patchouli oil,47,Patchouli oil,47,no_change
+Ethyl Maltol,ethyl maltol,Ethyl vanillin,69,Ethyl vanillin,69,no_change
+Ambrettolide,ambrettolide,Ambrette seed oil,68,Ambrette seed oil,68,no_change
+Cardamom Oil,cardamom oil,Cedarwood oil,64,Cedarwood oil,64,no_change
+Olibanum Oil,olibanum oil,Patchouli oil,56,Patchouli oil,56,no_change
+Amber Xtreme,amber xtreme,Ambroxan,50,Ambroxan,50,no_change
+Norlimbanol,norlimbanol,Geraniol,52,Geraniol,52,no_change
+Ambreine 50%,ambreine %,Ambroxan,52,Ambroxan,62,improved
+Elemi SFE,elemi sfe,Iso E Super,50,Iso E Super,50,no_change
+Muscenone Delta,muscenone delta,Synthetic musk,63,Synthetic musk,63,no_change
+Rose Crystals,rose crystals,Sandalore,45,Sandalore,45,no_change
+Pink Pepper Oil,pink pepper oil,Vetiver oil,53,Vetiver oil,53,no_change
+Opoponax Oil,opoponax oil,Linalyl propionate,60,Linalyl propionate,60,no_change
+Frankincense Oil,frankincense oil,Geraniol,50,Geraniol,50,no_change
+Safraleine,safraleine,Sandalore,52,Sandalore,52,no_change
+Geranium Egypt Oil,geranium egypt oil,Geraniol,61,Geraniol,61,no_change
+Ambrocenide Pure,ambrocenide pure,Ambroxan,50,Ambroxan,50,no_change
+Oud Assafi Firmenich 10%,oud assafi firmenich %,Linalool,39,Alpha-isomethyl ionone,38,no_change
+Birch Tar Oil Rectified 10%,birch tar oil rectified %,Ambrette seed oil,51,Ambrette seed oil,55,improved
+Coriander Oil,coriander oil,Vetiver oil,58,Vetiver oil,58,no_change
+Benzoin Oil,benzoin oil,Vetiver oil,54,Vetiver oil,54,no_change
+Vanilla Absolute 10%,vanilla absolute %,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Allspice Oil,allspice oil,Patchouli oil,56,Patchouli oil,56,no_change
+BHT,bht,Benzyl acetate,31,Benzyl acetate,31,no_change
+Cistus Oil,cistus oil,Ambrette seed oil,59,Ambrette seed oil,59,no_change
+Citroasis Base Firmenich,citroasis base firmenich,Citronellyl acetate,41,Citronellyl acetate,41,no_change
+Sylvamber,sylvamber,Ambroxan,47,Ambroxan,47,no_change
+Alpha Damascone,alpha damascone,Lactones (gamma),57,Lactones (gamma),57,no_change
+Sichuan Pepper Oil,sichuan pepper oil,Patchouli oil,51,Patchouli oil,51,no_change
+Anise Oil,anise oil,Vetiver oil,60,Vetiver oil,60,no_change
+Ylang Ylang Oil,ylang ylang oil,Sandalwood oil,52,Sandalwood oil,52,no_change
+Cumin Oil,cumin oil,Patchouli oil,63,Patchouli oil,63,no_change
+Orange Blossom Absolute,orange blossom absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Rose De Mai Absolute,rose de mai absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Mandarin Oil Green,mandarin oil green,Geraniol,53,Geraniol,53,no_change
+Muscenone Delta,muscenone delta,Synthetic musk,63,Synthetic musk,63,no_change
+Bacdanol,bacdanol,Geraniol,50,Geraniol,50,no_change
+Polysantol,polysantol,Lilial,53,Lilial,53,no_change
+Caryophyllene Pure,caryophyllene pure,Methyl cedryl ketone,47,Methyl cedryl ketone,47,no_change
+Isobornyl Cyclohexanol,isobornyl cyclohexanol,Anisyl alcohol,55,Anisyl alcohol,55,no_change
+Osyrol,osyrol,Lilial,54,Lilial,54,no_change
+Labdanum Absolute,labdanum absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Calone 1951,calone,Synthetic musk,44,Synthetic musk,61,improved
+Mysoral,mysoral,Lilial,66,Lilial,66,no_change
+Camphre ,camphre,Cashmeran,50,Cashmeran,50,no_change
+Ciste Oil,ciste oil,Citronellol,60,Citronellol,60,no_change
+Terpineol Pure Alpha,terpineol pure alpha,Alpha-isomethyl ionone,52,Alpha-isomethyl ionone,52,no_change
+Aldehyde C8,aldehyde c8,Anisaldehyde,69,Anisaldehyde,69,no_change
+Benzothiazol 10% DPG,benzothiazol % dpg,Benzyl acetate,45,Benzyl acetate,50,improved
+Total,total,Citral,54,Citral,54,no_change
+PRODUCT NAME,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Copahu Balsam,copahu balsam,Patchouli oil,46,Patchouli oil,46,no_change
+Jessemal,jessemal,Iso E Super,42,Iso E Super,42,no_change
+Fixolide,fixolide,Galaxolide,66,Galaxolide,66,no_change
+Ambreine,ambreine,Ambroxan,62,Ambroxan,62,no_change
+Ciste oil,ciste oil,Citronellol,60,Citronellol,60,no_change
+Civet Firmenich,civet firmenich,Vetiver oil,46,Vetiver oil,46,no_change
+DEP,dep,Hedione,40,Hedione,40,no_change
+C 8 Aldehyde 10%,c aldehyde %,Anisaldehyde,59,Anisaldehyde,72,improved
+Isopropylquinoline,isopropylquinoline,Ionone,50,Ionone,50,no_change
+TOTAL,total,Citral,54,Citral,54,no_change
+#,#,Alpha-isomethyl ionone,0,Alpha-isomethyl ionone,0,no_change
+1,,Geraniol,66,Alpha-isomethyl ionone,0,no_change
+2,,Eugenol,66,Alpha-isomethyl ionone,0,no_change
+3,,Geraniol,66,Alpha-isomethyl ionone,0,no_change
+4,,Eugenol,66,Alpha-isomethyl ionone,0,no_change
+5,,Alpha-isomethyl ionone,0,Alpha-isomethyl ionone,0,no_change
+6,,Geraniol,66,Alpha-isomethyl ionone,0,no_change
+7,,Geraniol,66,Alpha-isomethyl ionone,0,no_change
+8,,Alpha-isomethyl ionone,0,Alpha-isomethyl ionone,0,no_change
+9,,Alpha-isomethyl ionone,0,Alpha-isomethyl ionone,0,no_change
+10,,Linalool,6,Alpha-isomethyl ionone,0,no_change
+11,,Linalool,6,Alpha-isomethyl ionone,0,no_change
+12,,Geraniol,10,Alpha-isomethyl ionone,0,no_change
+13,,Linalool,13,Alpha-isomethyl ionone,0,no_change
+14,,Eugenol,8,Alpha-isomethyl ionone,0,no_change
+15,,Linalool,6,Alpha-isomethyl ionone,0,no_change
+16,,Linalool,13,Alpha-isomethyl ionone,0,no_change
+17,,Linalool,13,Alpha-isomethyl ionone,0,no_change
+18,,Linalool,6,Alpha-isomethyl ionone,0,no_change
+19,,Linalool,6,Alpha-isomethyl ionone,0,no_change
+20,,Eugenol,8,Alpha-isomethyl ionone,0,no_change
+21,,Eugenol,8,Alpha-isomethyl ionone,0,no_change
+22,,Eugenol,8,Alpha-isomethyl ionone,0,no_change
+23,,Geraniol,10,Alpha-isomethyl ionone,0,no_change
+24,,Eugenol,16,Alpha-isomethyl ionone,0,no_change
+25,,Eugenol,8,Alpha-isomethyl ionone,0,no_change
+26,,Geraniol,10,Alpha-isomethyl ionone,0,no_change
+27,,Geraniol,10,Alpha-isomethyl ionone,0,no_change
+28,,Eugenol,8,Alpha-isomethyl ionone,0,no_change
+29,,Eugenol,8,Alpha-isomethyl ionone,0,no_change
+30,,Linalool,6,Alpha-isomethyl ionone,0,no_change
+31,,Linalool,6,Alpha-isomethyl ionone,0,no_change
+32,,Eugenol,8,Alpha-isomethyl ionone,0,no_change
+33,,Linalool,6,Alpha-isomethyl ionone,0,no_change
+34,,Vanillin,12,Alpha-isomethyl ionone,0,no_change
+35,,Linalool,6,Alpha-isomethyl ionone,0,no_change
+36,,Linalool,13,Alpha-isomethyl ionone,0,no_change
+37,,Linalool,13,Alpha-isomethyl ionone,0,no_change
+38,,Linalool,6,Alpha-isomethyl ionone,0,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Ethylene Brassylate,ethylene brassylate,Methyl anthranilate,63,Methyl anthranilate,63,no_change
+Isoraldeine 95,isoraldeine,Anisaldehyde,53,Anisaldehyde,60,improved
+Macrolide Supra,macrolide supra,Galaxolide,48,Galaxolide,48,no_change
+Olibanum Oil,olibanum oil,Patchouli oil,56,Patchouli oil,56,no_change
+Tonalid,tonalid,Patchouli oil,50,Patchouli oil,50,no_change
+Benzoin Siam Resinoid,benzoin siam resinoid,Benzyl acetate,48,Benzyl acetate,48,no_change
+Geranium Oil China,geranium oil china,Geraniol,61,Geraniol,61,no_change
+Muscenone Delta,muscenone delta,Synthetic musk,63,Synthetic musk,63,no_change
+Labdanum Absolute,labdanum absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Alpha Ambrinol,alpha ambrinol,Alpha-isomethyl ionone,55,Alpha-isomethyl ionone,55,no_change
+Chamomile Oil Romania,chamomile oil romania,Patchouli oil,52,Patchouli oil,52,no_change
+Schinus Molle CO2 ,schinus molle co2,Cinnamyl alcohol,48,Cinnamyl alcohol,48,no_change
+Rose Oxide,rose oxide,Iso E Super,47,Iso E Super,47,no_change
+Cyclamen Aldehyde,cyclamen aldehyde,Anisaldehyde,55,Anisaldehyde,55,no_change
+Damascenone Total,damascenone total,Lactones (gamma),52,Lactones (gamma),52,no_change
+Lavandin Super,lavandin super,Iso E Super,62,Iso E Super,62,no_change
+Anethole,anethole,Nerol,61,Nerol,61,no_change
+Cassis Bourgeon Absolute,cassis bourgeon absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Neryl Acetate 10% DPG,neryl acetate % dpg,Benzyl acetate,66,Benzyl acetate,70,improved
+Cumin Oil,cumin oil,Patchouli oil,63,Patchouli oil,63,no_change
+Magnolan,magnolan,Eugenol,53,Eugenol,53,no_change
+Methyl Salicylate 10% DPG,methyl salicylate % dpg,Methyl ionone,63,Methyl anthranilate,65,improved
+Ethyl Caprylate 10% DPG,ethyl caprylate % dpg,Methyl anthranilate,58,Methyl anthranilate,63,improved
+Phenylethyl Isobutyrate 10% DPG,phenylethyl isobutyrate % dpg,Linalyl butyrate,56,Linalyl butyrate,60,improved
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+DEP  ,dep,Hedione,40,Hedione,40,no_change
+Vertofix  ,vertofix,Vetiver oil,53,Vetiver oil,53,no_change
+Lemon Oil RCO ,lemon oil rco,Cedarwood oil,53,Cedarwood oil,53,no_change
+Jasmonal H  ,jasmonal h,Hedione,54,Hedione,54,no_change
+Spearmint Oil 10% DEP  ,spearmint oil % dep,Iso E Super,51,Iso E Super,57,improved
+Fixolide  ,fixolide,Galaxolide,66,Galaxolide,66,no_change
+Cuminic Aldehyde 10% DEP  ,cuminic aldehyde % dep,Anisaldehyde,45,Anisaldehyde,50,improved
+Tagetes Oil 10% DEP  ,tagetes oil % dep,Ambrette seed oil,51,Ambrette seed oil,56,improved
+Methyl Pamplemousse  ,methyl pamplemousse,Methyl ionone,63,Methyl ionone,63,no_change
+Lime Distilled Oil  ,lime oil,Vetiver oil,48,Vetiver oil,63,improved
+Petitgrain Oil  ,petitgrain oil,Vetiver oil,64,Vetiver oil,64,no_change
+Artemisia Oil 10% DEP  ,artemisia oil % dep,Ambrette seed oil,54,Ambrette seed oil,58,improved
+Cistus Labdanum Absolute 10% DEP  ,cistus labdanum absolute % dep,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Tamarine Base (Firm) 10% DEP  ,tamarine base firm % dep,Linalool,41,Citronellyl acetate,43,improved
+Incense Resinoid 50%  ,incense resinoid %,Isoeugenol,41,Isoeugenol,46,improved
+Coriander Oil  ,coriander oil,Vetiver oil,58,Vetiver oil,58,no_change
+Lavandin Abryal Oil  ,lavandin abryal oil,Ambrette seed oil,50,Ambrette seed oil,50,no_change
+Allyl Amyl Glycolate 10% DEP  ,allyl amyl glycolate % dep,Eugenol,48,Linalyl propionate,47,no_change
+Vertenex  ,vertenex,Limonene,58,Limonene,58,no_change
+Adoxal 10% DEP  ,adoxal % dep,Sandalore,45,Sandalore,52,improved
+Bacdanol  ,bacdanol,Geraniol,50,Geraniol,50,no_change
+Cardamom Oil 10% DEP  ,cardamom oil % dep,Cedarwood oil,56,Cedarwood oil,62,improved
+Anethole  ,anethole,Nerol,61,Nerol,61,no_change
+Myrtle Oil  ,myrtle oil,Dihydromyrcenol,60,Dihydromyrcenol,60,no_change
+Triplal 10% DEP  ,triplal % dep,Citral,45,Citral,52,improved
+Evernyl  ,evernyl,Eugenol,57,Eugenol,57,no_change
+Andrane  ,andrane,Sandalore,62,Sandalore,62,no_change
+Isobutylquinoline  ,isobutylquinoline,Ionone,52,Ionone,52,no_change
+Pepper Oil  ,pepper oil,Vetiver oil,66,Vetiver oil,66,no_change
+Rectified Pine Tar 1% DEP  ,rectified pine tar % dep,Linalool,42,Vetiver oil,42,no_change
+Total,total,Citral,54,Citral,54,no_change
+Rose Morocco Absolute,rose morocco absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+C 9 Aldehyde 1% DEP,c aldehyde % dep,Anisaldehyde,53,Anisaldehyde,61,improved
+Rhodinol Bourbon,rhodinol bourbon,Linalyl butyrate,43,Linalyl butyrate,43,no_change
+Phenyl Ethyl Acetate 10% DEP,phenyl ethyl acetate % dep,Benzyl acetate,66,Benzyl acetate,66,no_change
+DEP,dep,Hedione,40,Hedione,40,no_change
+C 11 Aldehyde 10% DEP,c aldehyde % dep,Anisaldehyde,50,Anisaldehyde,61,improved
+Egyptian Geranium oil,egyptian geranium oil,Vetiver oil,56,Vetiver oil,56,no_change
+Turkish Rose Oil,turkish rose oil,Vetiver oil,51,Vetiver oil,51,no_change
+Geranyl Formate,geranyl formate,Benzyl acetate,55,Benzyl acetate,55,no_change
+Rosafix,rosafix,Ambroxan,40,Ambroxan,40,no_change
+Blue Camomile Oil 10% DEP,blue camomile oil % dep,Ambrette seed oil,43,Ambrette seed oil,47,improved
+Methyl Octin Carbonate 10% DEP,methyl octin carbonate % dep,Methyl ionone,63,Methyl ionone,63,no_change
+TOTAL,total,Citral,54,Citral,54,no_change
+PRODUCT NAME,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Bergamote,bergamote,Benzyl acetate,48,Benzyl acetate,48,no_change
+Jasmin Absolute type base,jasmin absolute base,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Œillet 35 (œillet base),œillet œillet base,Linalyl butyrate,48,Linalyl butyrate,53,improved
+DEP,dep,Hedione,40,Hedione,40,no_change
+Gamma cœur Methylionone,gamma cœur methylionone,Lactones (gamma),61,Lactones (gamma),61,no_change
+Kephalis,kephalis,Patchouli oil,47,Patchouli oil,47,no_change
+Ylang oil,ylang oil,Sandalwood oil,52,Sandalwood oil,52,no_change
+Cis 3 Hexenyl Acetate,cis hexenyl acetate,Benzyl acetate,68,Benzyl acetate,72,improved
+Vertofix,vertofix,Vetiver oil,53,Vetiver oil,53,no_change
+Musc Ambrette Substitute,musc ambrette substitute,Ambrette seed oil,64,Ambrette seed oil,64,no_change
+Civet CNC base,civet cnc base,Benzyl acetate,42,Benzyl acetate,42,no_change
+Mandarine oil,mandarine oil,Sandalwood oil,59,Sandalwood oil,59,no_change
+Persicol,persicol,Geraniol,62,Geraniol,62,no_change
+Mirabelle 2000,mirabelle,Citral,40,Citral,53,improved
+Castoreum resinoid 50% ,castoreum resinoid %,Coumarin,48,Coumarin,53,improved
+Phenylacetic Acid,phenylacetic acid,Benzyl acetate,45,Benzyl acetate,45,no_change
+Nutmeg oil,nutmeg oil,Vetiver oil,57,Vetiver oil,57,no_change
+Estragon,estragon,Citral,50,Citral,50,no_change
+Ambrettolide,ambrettolide,Ambrette seed oil,68,Ambrette seed oil,68,no_change
+C 12 MNA ,c mna,Cinnamal,37,Cinnamal,46,improved
+Cuir HF (Synarome),cuir hf synarome,Dihydromyrcenol,45,Dihydromyrcenol,45,no_change
+Coriander oil,coriander oil,Vetiver oil,58,Vetiver oil,58,no_change
+Costus Oliffac,costus oliffac,Patchouli oil,43,Patchouli oil,43,no_change
+Cumin oil,cumin oil,Patchouli oil,63,Patchouli oil,63,no_change
+Rose oil Bulgarian type,rose oil bulgarian,Ambrette seed oil,50,Ambrette seed oil,51,improved
+Animalys 1745,animalys,Anisaldehyde,48,Citral,62,improved
+Ambrarome,ambrarome,Ambroxan,58,Ambroxan,58,no_change
+TOTAL,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Vertofix,vertofix,Vetiver oil,53,Vetiver oil,53,no_change
+Katmandol Base,katmandol base,Benzyl acetate,46,Benzyl acetate,46,no_change
+Muguet Vert Base,muguet vert base,Vetiver oil,44,Vetiver oil,44,no_change
+Hyacinth Longchamp IFF,hyacinth longchamp iff,Isoamyl acetate,43,Isoamyl acetate,43,no_change
+Ylang OIl Extra,ylang oil extra,Vetiver oil,53,Vetiver oil,53,no_change
+Carrot Seed Oil 10% DEP,carrot seed oil % dep,Ambrette seed oil,66,Ambrette seed oil,72,improved
+Gamma Cœur Methylionone,gamma cœur methylionone,Lactones (gamma),61,Lactones (gamma),61,no_change
+Jasmin Absolute Type,jasmin absolute,Oakmoss absolute,66,Oakmoss absolute,70,improved
+C 14 Aldehyde 10% DEP,c aldehyde % dep,Anisaldehyde,50,Anisaldehyde,61,improved
+Rhodinol,rhodinol,Hedione,53,Hedione,53,no_change
+Fixateur 404 10% DEP,fixateur % dep,Geraniol,36,Iso E Super,43,improved
+Ambrarome Synarome 10% DEP,ambrarome synarome % dep,Ambrette seed oil,42,Ambrette seed oil,46,improved
+Styrax Base,styrax base,Cashmeran,50,Cashmeran,50,no_change
+C 11 Aldehyde 10% DEP,c aldehyde % dep,Anisaldehyde,50,Anisaldehyde,61,improved
+Exaltolide 10% DEP,exaltolide % dep,Galaxolide,51,Galaxolide,58,improved
+Rese Oil Bulgarian Type,rese oil bulgarian,Ambrette seed oil,50,Ambrette seed oil,51,improved
+C 9 Aldehyde 10% DEP,c aldehyde % dep,Anisaldehyde,51,Anisaldehyde,61,improved
+C 10 Aldehyde 10% DEP,c aldehyde % dep,Anisaldehyde,55,Anisaldehyde,61,improved
+C 12 L Aldehyde 10% DEP,c aldehyde % dep,Linalool,52,Anisaldehyde,61,improved
+Oxyphenylon 10% DEP,oxyphenylon % dep,Eugenol,48,Eugenol,47,no_change
+Fixomusc Firmenich,fixomusc firmenich,Musk ketone,41,Musk ketone,41,no_change
+Galbanum Oil,galbanum oil,Galaxolide,54,Galaxolide,54,no_change
+DEP,dep,Hedione,40,Hedione,40,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Bergamot Oil Bergaptene Free,bergamot oil bergaptene free,Ambrette seed oil,57,Ambrette seed oil,57,no_change
+Methyl Pamplemousse,methyl pamplemousse,Methyl ionone,63,Methyl ionone,63,no_change
+Hexyl Cinnamic Aldehyde,hexyl cinnamic aldehyde,Cinnamyl alcohol,61,Cinnamyl alcohol,61,no_change
+Magnolan,magnolan,Eugenol,53,Eugenol,53,no_change
+Elemi Oil,elemi oil,Vetiver oil,60,Vetiver oil,60,no_change
+Grapefruit Oil,grapefruit oil,Geraniol,54,Geraniol,54,no_change
+Globacenide Symrise,globacenide symrise,Anisaldehyde,45,Anisaldehyde,45,no_change
+Schinus Molle Pink Pepper Oil,schinus molle pink pepper oil,Vetiver oil,42,Vetiver oil,42,no_change
+Florol,florol,Linalool,57,Linalool,57,no_change
+Black Pepper Oil,black pepper oil,Ambrette seed oil,54,Ambrette seed oil,54,no_change
+Veramoss,veramoss,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Geranium Oil Egypt,geranium oil egypt,Geraniol,61,Geraniol,61,no_change
+Benzoin Siam Resinoid,benzoin siam resinoid,Benzyl acetate,48,Benzyl acetate,48,no_change
+Nectaryl,nectaryl,Nerol,61,Nerol,61,no_change
+Florhydral 1% DPG,florhydral % dpg,Lilial,47,Lilial,52,improved
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Mandarin OIl Green,mandarin oil green,Geraniol,53,Geraniol,53,no_change
+Sweet Orange Oil,sweet orange oil,Ambrette seed oil,60,Ambrette seed oil,60,no_change
+Methyl Pamplemousse,methyl pamplemousse,Methyl ionone,63,Methyl ionone,63,no_change
+Amyris Oil,amyris oil,Ambrette seed oil,59,Ambrette seed oil,59,no_change
+Caryophyllene Pur,caryophyllene pur,Methyl cedryl ketone,43,Methyl cedryl ketone,43,no_change
+Cumin Oil,cumin oil,Patchouli oil,63,Patchouli oil,63,no_change
+Eucalyptus Globulus Oil,eucalyptus globulus oil,Patchouli oil,50,Patchouli oil,50,no_change
+Damascone Alpha,damascone alpha,Lactones (gamma),57,Lactones (gamma),57,no_change
+Terpinolene 20,terpinolene,Ionone,50,Ionone,58,improved
+Ethyl Benzoate,ethyl benzoate,Methyl ionone,66,Methyl ionone,66,no_change
+Floropal,floropal,Lilial,61,Lilial,61,no_change
+Chamomile Oil Romanian,chamomile oil romanian,Patchouli oil,51,Patchouli oil,51,no_change
+Labdanum Oil,labdanum oil,Sandalwood oil,53,Sandalwood oil,53,no_change
+Rose Oxide 10% DPG,rose oxide % dpg,Hydroxycitronellal,43,Hydroxycitronellal,43,no_change
+Aldehyde C9 10% DPG,aldehyde c9 % dpg,Anisaldehyde,53,Anisaldehyde,59,improved
+Aldehyde C8,aldehyde c8,Anisaldehyde,69,Anisaldehyde,69,no_change
+Camphor,camphor,Cashmeran,50,Cashmeran,50,no_change
+Pyranol (Florol),pyranol florol,Anisyl alcohol,57,Anisyl alcohol,57,no_change
+Menthone-L,menthone-l,Limonene,55,Limonene,55,no_change
+Ambrettolide,ambrettolide,Ambrette seed oil,68,Ambrette seed oil,68,no_change
+Maltol ,maltol,Linalool,57,Linalool,57,no_change
+Borneol ,borneol,Nerol,66,Nerol,66,no_change
+Isoraldeine 95,isoraldeine,Anisaldehyde,53,Anisaldehyde,60,improved
+Vertofix,vertofix,Vetiver oil,53,Vetiver oil,53,no_change
+Ethylene Brassylate,ethylene brassylate,Methyl anthranilate,63,Methyl anthranilate,63,no_change
+Aldehyde C12 MNA,aldehyde c12 mna,Anisaldehyde,57,Anisaldehyde,57,no_change
+Geranyl Formate,geranyl formate,Benzyl acetate,55,Benzyl acetate,55,no_change
+Hexyl Cinnamic Aldehyde,hexyl cinnamic aldehyde,Cinnamyl alcohol,61,Cinnamyl alcohol,61,no_change
+Styrene,styrene,Limonene,50,Limonene,50,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Vertofix,vertofix,Vetiver oil,53,Vetiver oil,53,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Hexyl Cinnamic Aldehyde,hexyl cinnamic aldehyde,Cinnamyl alcohol,61,Cinnamyl alcohol,61,no_change
+Timberol ,timberol,Nerol,61,Nerol,61,no_change
+Polysantol,polysantol,Lilial,53,Lilial,53,no_change
+Amyris Oil,amyris oil,Ambrette seed oil,59,Ambrette seed oil,59,no_change
+Cis-3 Hexenyl Salicylate,cis- hexenyl salicylate,Benzyl acetate,45,Benzyl acetate,47,improved
+Orange Oil,orange oil,Ionone,50,Ionone,50,no_change
+Cedroxyde,cedroxyde,Cedarwood oil,54,Cedarwood oil,54,no_change
+Kephalis,kephalis,Patchouli oil,47,Patchouli oil,47,no_change
+Alpha Ambrinol,alpha ambrinol,Alpha-isomethyl ionone,55,Alpha-isomethyl ionone,55,no_change
+Mandarin OIl Green,mandarin oil green,Geraniol,53,Geraniol,53,no_change
+Schinus Molle CO2,schinus molle co2,Cinnamyl alcohol,48,Cinnamyl alcohol,48,no_change
+Vetynal (Caryophyllene Acetate),vetynal caryophyllene acetate,Benzyl acetate,66,Benzyl acetate,66,no_change
+Indolarome,indolarome,Sandalore,52,Sandalore,52,no_change
+Galbex 183,galbex,Galaxolide,40,Galaxolide,50,improved
+Caryophyllene Pur,caryophyllene pur,Methyl cedryl ketone,43,Methyl cedryl ketone,43,no_change
+Nagarmotha Oil,nagarmotha oil,Cedarwood oil,51,Cedarwood oil,51,no_change
+Bacdanol,bacdanol,Geraniol,50,Geraniol,50,no_change
+Isophytol,isophytol,Isoeugenol,52,Isoeugenol,52,no_change
+Polysantol,polysantol,Lilial,53,Lilial,53,no_change
+Cumin Oil,cumin oil,Patchouli oil,63,Patchouli oil,63,no_change
+Methyl Paracresol (Para Cresyl Methyl Ether),methyl paracresol para cresyl methyl ether,Methyl ionone,63,Methyl ionone,63,no_change
+Ethylene Brassylate,ethylene brassylate,Methyl anthranilate,63,Methyl anthranilate,63,no_change
+Delphone,delphone,Hedione,53,Hedione,53,no_change
+Fleuramone,fleuramone,Limonene,55,Limonene,55,no_change
+Benzylacetone,benzylacetone,Benzyl acetate,68,Benzyl acetate,68,no_change
+Terpinolene 20,terpinolene,Ionone,50,Ionone,58,improved
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Florol,florol,Linalool,57,Linalool,57,no_change
+Cis-3 Hexenyl Salicylate,cis- hexenyl salicylate,Benzyl acetate,45,Benzyl acetate,47,improved
+Nagarmotha Oil,nagarmotha oil,Cedarwood oil,51,Cedarwood oil,51,no_change
+Isoraldeine 70,isoraldeine,Anisaldehyde,53,Anisaldehyde,60,improved
+Cardamom Oil,cardamom oil,Cedarwood oil,64,Cedarwood oil,64,no_change
+Caryophyllene ,caryophyllene,Cashmeran,45,Cashmeran,45,no_change
+Irone Alpha,irone alpha,Alpha-isomethyl ionone,62,Alpha-isomethyl ionone,62,no_change
+Iso Amyl Salicylate,iso amyl salicylate,Linalyl propionate,48,Linalyl propionate,48,no_change
+Amberketal 8.5% IPM,amberketal % ipm,Ambrette seed oil,45,Ambrette seed oil,51,improved
+Aldehyde C14,aldehyde c14,Anisaldehyde,66,Anisaldehyde,66,no_change
+Zingerone,zingerone,Ionone,66,Ionone,66,no_change
+Ambrocenide Pur,ambrocenide pur,Ambroxan,52,Ambroxan,52,no_change
+Polysantol,polysantol,Lilial,53,Lilial,53,no_change
+Diethyl Tartrate,diethyl tartrate,Benzyl acetate,56,Benzyl acetate,56,no_change
+Damascone Beta,damascone beta,Synthetic musk,57,Synthetic musk,57,no_change
+Phenyl Hexanol,phenyl hexanol,Benzyl alcohol,57,Benzyl alcohol,57,no_change
+Galbex 183,galbex,Galaxolide,40,Galaxolide,50,improved
+Bisabolol Alpha,bisabolol alpha,Alpha-isomethyl ionone,54,Alpha-isomethyl ionone,54,no_change
+Indolarome,indolarome,Sandalore,52,Sandalore,52,no_change
+Terpineol Pur Alpha,terpineol pur alpha,Alpha-isomethyl ionone,53,Alpha-isomethyl ionone,53,no_change
+Jasmin Absolute Egypt,jasmin absolute egypt,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Acetophenone,acetophenone,Ionone,55,Ionone,55,no_change
+Castoreum Givco 116 10% DPG,castoreum givco % dpg,Isoamyl acetate,34,Isoeugenol,41,improved
+Butyl Quinoline Secondary,butyl quinoline secondary,Linalyl butyrate,48,Linalyl butyrate,48,no_change
+Cis-3 Hexenyl Butyrate,cis- hexenyl butyrate,Linalyl butyrate,68,Linalyl butyrate,72,improved
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Isoraldeine 95,isoraldeine,Anisaldehyde,53,Anisaldehyde,60,improved
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Norlimbanol Pur,norlimbanol pur,Oakmoss absolute,43,Oakmoss absolute,43,no_change
+Polysantol,polysantol,Lilial,53,Lilial,53,no_change
+"Amberketal 8,5% IPM",amberketal % ipm,Ambrette seed oil,45,Ambrette seed oil,51,improved
+Mandarin Oil Green,mandarin oil green,Geraniol,53,Geraniol,53,no_change
+Cognac Oil White (Lie de Vin),cognac oil white lie de vin,Vetiver oil,42,Vetiver oil,42,no_change
+Polysantol,polysantol,Lilial,53,Lilial,53,no_change
+Muscenone Delta,muscenone delta,Synthetic musk,63,Synthetic musk,63,no_change
+Sweet Orange Oil,sweet orange oil,Ambrette seed oil,60,Ambrette seed oil,60,no_change
+Amber Core,amber core,Ambroxan,55,Ambroxan,55,no_change
+Cedramber,cedramber,Cashmeran,55,Cashmeran,55,no_change
+Olibanum Oil,olibanum oil,Patchouli oil,56,Patchouli oil,56,no_change
+Pyranol - Florol,pyranol - florol,Anisyl alcohol,57,Anisyl alcohol,57,no_change
+Isobornyl Cyclohexanol,isobornyl cyclohexanol,Anisyl alcohol,55,Anisyl alcohol,55,no_change
+Bois Ambrene Forte,bois ambrene forte,Ambrette seed oil,62,Ambrette seed oil,62,no_change
+Hexyl Cinnamic Aldehyde,hexyl cinnamic aldehyde,Cinnamyl alcohol,61,Cinnamyl alcohol,61,no_change
+Pepper Sichuan CO2,pepper sichuan co2,Linalyl acetate,41,Linalyl acetate,41,no_change
+Nagarmotha Oil,nagarmotha oil,Cedarwood oil,51,Cedarwood oil,51,no_change
+Phenyl Hexanol,phenyl hexanol,Benzyl alcohol,57,Benzyl alcohol,57,no_change
+Ylang Oil,ylang oil,Sandalwood oil,52,Sandalwood oil,52,no_change
+Cinnamon Bark Oil,cinnamon bark oil,Cinnamal,56,Cinnamal,56,no_change
+Strallyl Acetate 10% DPG,strallyl acetate % dpg,Linalyl acetate,68,Linalyl acetate,73,improved
+Cis 3 Hexenol 10% DPG,cis hexenol % dpg,Isoeugenol,46,Isoeugenol,56,improved
+Helional,helional,Hedione,66,Hedione,66,no_change
+Benzoate Methyl 10% DPG,benzoate methyl % dpg,Methyl ionone,63,Methyl ionone,63,no_change
+Black Pepper Oil,black pepper oil,Ambrette seed oil,54,Ambrette seed oil,54,no_change
+Cinnamic Aldehyde,cinnamic aldehyde,Cinnamyl alcohol,60,Cinnamyl alcohol,60,no_change
+Dimethyl Phenylethyl Carbinol,dimethyl phenylethyl carbinol,Linalool,52,Linalool,52,no_change
+Frambinone Methyl Ether,frambinone methyl ether,Methyl ionone,66,Methyl ionone,66,no_change
+Hexenyl Acetate 10% DPG,hexenyl acetate % dpg,Benzyl acetate,66,Benzyl acetate,72,improved
+Benzylacetone,benzylacetone,Benzyl acetate,68,Benzyl acetate,68,no_change
+Rose Oxide,rose oxide,Iso E Super,47,Iso E Super,47,no_change
+Sclareolide,sclareolide,Galaxolide,66,Galaxolide,66,no_change
+Galbanum Oil,galbanum oil,Galaxolide,54,Galaxolide,54,no_change
+Ambreine,ambreine,Ambroxan,62,Ambroxan,62,no_change
+Terpineol Pur Alpha,terpineol pur alpha,Alpha-isomethyl ionone,53,Alpha-isomethyl ionone,53,no_change
+Geranyl Formate,geranyl formate,Benzyl acetate,55,Benzyl acetate,55,no_change
+Methyl Paracresol,methyl paracresol,Methyl ionone,63,Methyl ionone,63,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Ethylene Brassylate Glycol,ethylene brassylate glycol,Methyl anthranilate,53,Methyl anthranilate,53,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Muscenone Delta,muscenone delta,Synthetic musk,63,Synthetic musk,63,no_change
+Rose Oxide,rose oxide,Iso E Super,47,Iso E Super,47,no_change
+Canthoxal,canthoxal,Patchouli oil,55,Patchouli oil,55,no_change
+Labdanum Absolute,labdanum absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Geranium Oil Egypt,geranium oil egypt,Geraniol,61,Geraniol,61,no_change
+Irone Alpha,irone alpha,Alpha-isomethyl ionone,62,Alpha-isomethyl ionone,62,no_change
+Nagarmotha Oil,nagarmotha oil,Cedarwood oil,51,Cedarwood oil,51,no_change
+Rose Oil Bulgarian,rose oil bulgarian,Ambrette seed oil,51,Ambrette seed oil,51,no_change
+Ginger Oil,ginger oil,Nerol,66,Nerol,66,no_change
+Bisabolol Alpha,bisabolol alpha,Alpha-isomethyl ionone,54,Alpha-isomethyl ionone,54,no_change
+Caryophyllene ,caryophyllene,Cashmeran,45,Cashmeran,45,no_change
+Aldehyde C14,aldehyde c14,Anisaldehyde,66,Anisaldehyde,66,no_change
+Amyris Oil,amyris oil,Ambrette seed oil,59,Ambrette seed oil,59,no_change
+Firascone,firascone,Synthetic musk,62,Synthetic musk,62,no_change
+Menthone-L,menthone-l,Limonene,55,Limonene,55,no_change
+Damascone -Beta,damascone -beta,Synthetic musk,57,Synthetic musk,57,no_change
+Butyl Quinoline Secondary,butyl quinoline secondary,Linalyl butyrate,48,Linalyl butyrate,48,no_change
+Geranyl Formate,geranyl formate,Benzyl acetate,55,Benzyl acetate,55,no_change
+Nootkatone Crystal,nootkatone crystal,Methyl cedryl ketone,52,Methyl cedryl ketone,52,no_change
+Phenylethyl Formate,phenylethyl formate,Methyl anthranilate,52,Methyl anthranilate,52,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Ambrettolide HC,ambrettolide hc,Ambrette seed oil,62,Ambrette seed oil,62,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Heliotropin,heliotropin,Hedione,55,Hedione,55,no_change
+Petalia / Peonile,petalia / peonile,Patchouli oil,57,Patchouli oil,57,no_change
+Jasmin Absolute Egypt,jasmin absolute egypt,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Damascenone Total,damascenone total,Lactones (gamma),52,Lactones (gamma),52,no_change
+Cis-3-Hexenyl Acetate 10% DPG,cis--hexenyl acetate % dpg,Benzyl acetate,66,Benzyl acetate,66,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Tonalide,tonalide,Galaxolide,55,Galaxolide,55,no_change
+Orcanox,orcanox,Geraniol,53,Geraniol,53,no_change
+Vertofix Coeur,vertofix coeur,Vetiver oil,48,Vetiver oil,48,no_change
+Bergamot Oil Italy,bergamot oil italy,Linalyl butyrate,58,Linalyl butyrate,58,no_change
+Velvione,velvione,Hedione,66,Hedione,66,no_change
+Macrolide,macrolide,Galaxolide,63,Galaxolide,63,no_change
+Ambrettolide HC Supreme,ambrettolide hc supreme,Ambrette seed oil,65,Ambrette seed oil,65,no_change
+Diethyl Phthalate,diethyl phthalate,Benzyl acetate,60,Benzyl acetate,60,no_change
+Agrumex,agrumex,Ambroxan,40,Ambroxan,40,no_change
+BHT,bht,Benzyl acetate,31,Benzyl acetate,31,no_change
+Ethylene Brassylate,ethylene brassylate,Methyl anthranilate,63,Methyl anthranilate,63,no_change
+Octyl Salicylate,octyl salicylate,Linalyl propionate,47,Linalyl propionate,47,no_change
+Geranium Oil Egypt,geranium oil egypt,Geraniol,61,Geraniol,61,no_change
+Mandarin Oil Italy,mandarin oil italy,Sandalwood oil,50,Sandalwood oil,50,no_change
+Tonka Bean Absolute,tonka bean absolute,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Cedrol Crystals,cedrol crystals,Cedarwood oil,50,Cedarwood oil,50,no_change
+Caraway Oil 10% DEP,caraway oil % dep,Cedarwood oil,58,Cedarwood oil,64,improved
+Cinnamon Leaf Oil,cinnamon leaf oil,Cinnamal,64,Cinnamal,64,no_change
+Ethyl Acetate 10% DEP,ethyl acetate % dep,Benzyl acetate,66,Benzyl acetate,70,improved
+Neryl Acetate 10% DPG,neryl acetate % dpg,Benzyl acetate,66,Benzyl acetate,70,improved
+Cistus Oil,cistus oil,Ambrette seed oil,59,Ambrette seed oil,59,no_change
+Thesaron,thesaron,Hedione,53,Hedione,53,no_change
+Geranyl Acetate 10% DPG,geranyl acetate % dpg,Benzyl acetate,66,Benzyl acetate,72,improved
+Exaltone,exaltone,Lactones (gamma),57,Lactones (gamma),57,no_change
+Rose Oxide L 10% DPG,rose oxide l % dpg,Linalool,42,Galaxolide,46,improved
+Orange Oil Brazil,orange oil brazil,Ambrette seed oil,47,Ambrette seed oil,47,no_change
+Hexyl Acetate 10% DPG,hexyl acetate % dpg,Benzyl acetate,66,Benzyl acetate,70,improved
+Ambrarome Abs 50% DEP,ambrarome abs % dep,Oakmoss absolute,38,Oakmoss absolute,42,improved
+Beta Dihydroionone,beta dihydroionone,Dihydromyrcenol,54,Dihydromyrcenol,54,no_change
+Isopropyl Myristate,isopropyl myristate,Linalyl propionate,48,Linalyl propionate,48,no_change
+Styralyl Acetate 10% DPG,styralyl acetate % dpg,Linalyl acetate,68,Linalyl acetate,73,improved
+Caryophyllene Rectified,caryophyllene rectified,Methyl cedryl ketone,46,Methyl cedryl ketone,46,no_change
+Dimethyl Benzyl Carbinol 10% DEP,dimethyl benzyl carbinol % dep,Linalool,61,Benzyl acetate,60,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Hexadecanolide,hexadecanolide,Galaxolide,58,Galaxolide,58,no_change
+Cinnamon Bark Oil Ceylon,cinnamon bark oil ceylon,Cinnamyl alcohol,55,Cinnamyl alcohol,55,no_change
+Propionic Acid,propionic acid,Linalyl propionate,56,Linalyl propionate,56,no_change
+Ambrocenide,ambrocenide,Ambroxan,63,Ambroxan,63,no_change
+Total Damascenone,total damascenone,Lactones (gamma),52,Lactones (gamma),52,no_change
+Eucalyptol 10% DPG,eucalyptol % dpg,Lactones (gamma),41,Geraniol,45,improved
+Helional,helional,Hedione,66,Hedione,66,no_change
+Isobutyl Quinoline,isobutyl quinoline,Ethyl vanillin,50,Ethyl vanillin,50,no_change
+Alpha Terpineol 10% DPG,alpha terpineol % dpg,Alpha-isomethyl ionone,50,Alpha-isomethyl ionone,53,improved
+Aldehyde C-18 10% DPG,aldehyde c- % dpg,Anisaldehyde,50,Anisaldehyde,61,improved
+Ambrinol S,ambrinol s,Ambrette seed oil,59,Ambrette seed oil,59,no_change
+Menthone L,menthone l,Limonene,55,Limonene,55,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Vertofix Coeur,vertofix coeur,Vetiver oil,48,Vetiver oil,48,no_change
+Celestolide,celestolide,Galaxolide,57,Galaxolide,57,no_change
+Tonalide,tonalide,Galaxolide,55,Galaxolide,55,no_change
+Ethyl Maltol,ethyl maltol,Ethyl vanillin,69,Ethyl vanillin,69,no_change
+Preunella IFF,preunella iff,Citronellol,50,Citronellol,50,no_change
+Amber Core,amber core,Ambroxan,55,Ambroxan,55,no_change
+Zenolide,zenolide,Galaxolide,55,Galaxolide,55,no_change
+Ylang Ylang Oil II,ylang ylang oil ii,Ambrette seed oil,48,Ambrette seed oil,48,no_change
+Cis-3-Hexenyl Salicylate,cis--hexenyl salicylate,Benzyl acetate,45,Benzyl acetate,47,improved
+Muscenone Delta,muscenone delta,Synthetic musk,63,Synthetic musk,63,no_change
+Phenyl Propyl Alcohol,phenyl propyl alcohol,Benzyl alcohol,68,Benzyl alcohol,68,no_change
+Triethyl Citrate,triethyl citrate,Citronellyl acetate,62,Citronellyl acetate,62,no_change
+Cypress Oil,cypress oil,Ambrette seed oil,50,Ambrette seed oil,50,no_change
+Bicyclononalactone,bicyclononalactone,Lactones (gamma),51,Lactones (gamma),51,no_change
+Beeswax Absolute IFF,beeswax absolute iff,Oakmoss absolute,66,Oakmoss absolute,66,no_change
+Helional,helional,Hedione,66,Hedione,66,no_change
+Total,total,Citral,54,Citral,54,no_change
+Product Name,product name,Oakmoss absolute,48,Oakmoss absolute,48,no_change
+Helvetolide,helvetolide,Galaxolide,57,Galaxolide,57,no_change
+Mandarin Oil Green,mandarin oil green,Geraniol,53,Geraniol,53,no_change
+Sweet Orange Oil,sweet orange oil,Ambrette seed oil,60,Ambrette seed oil,60,no_change
+Timberol,timberol,Nerol,61,Nerol,61,no_change
+Polysantol,polysantol,Lilial,53,Lilial,53,no_change
+Alpha Damascone,alpha damascone,Lactones (gamma),57,Lactones (gamma),57,no_change
+Copaiba Balsam Oil,copaiba balsam oil,Patchouli oil,51,Patchouli oil,51,no_change
+Lavandin Oil Grosso,lavandin oil grosso,Geraniol,51,Geraniol,51,no_change
+Isobornyl Cyclohexanol,isobornyl cyclohexanol,Anisyl alcohol,55,Anisyl alcohol,55,no_change
+Mentha Oil Arvensis,mentha oil arvensis,Vetiver oil,53,Vetiver oil,53,no_change
+Dipropylene Glycol,dipropylene glycol,Citronellol,55,Citronellol,55,no_change
+Irone Alpha,irone alpha,Alpha-isomethyl ionone,62,Alpha-isomethyl ionone,62,no_change
+Eucalyptus Globulus Oil,eucalyptus globulus oil,Patchouli oil,50,Patchouli oil,50,no_change
+Ambrettolide,ambrettolide,Ambrette seed oil,68,Ambrette seed oil,68,no_change
+Vertofix,vertofix,Vetiver oil,53,Vetiver oil,53,no_change
+Amyris Oil,amyris oil,Ambrette seed oil,59,Ambrette seed oil,59,no_change
+Isoraldeine 70,isoraldeine,Anisaldehyde,53,Anisaldehyde,60,improved
+Methyl Pamplemousse,methyl pamplemousse,Methyl ionone,63,Methyl ionone,63,no_change
+Muscenone Delta,muscenone delta,Synthetic musk,63,Synthetic musk,63,no_change
+Tea Tree Oil,tea tree oil,Ambrette seed oil,62,Ambrette seed oil,62,no_change
+Tonalid,tonalid,Patchouli oil,50,Patchouli oil,50,no_change
+Terpineol Pure Alpha,terpineol pure alpha,Alpha-isomethyl ionone,52,Alpha-isomethyl ionone,52,no_change
+Borneol Crystal,borneol crystal,Cinnamyl alcohol,45,Cinnamyl alcohol,45,no_change
+Ligustral Triplal,ligustral triplal,Lilial,52,Lilial,52,no_change
+Thymol Crystal,thymol crystal,Methyl cedryl ketone,52,Methyl cedryl ketone,52,no_change
+Hexyl Isobutyrate,hexyl isobutyrate,Iso E Super,50,Iso E Super,50,no_change
+Calone 1951,calone,Synthetic musk,44,Synthetic musk,61,improved
+L-Carvone,l-carvone,Citronellol,60,Citronellol,60,no_change
+Melonal,melonal,Citral,53,Citral,53,no_change
+Total,total,Citral,54,Citral,54,no_change
+Example Ingredient,example ingredient,Alpha-isomethyl ionone,45,Alpha-isomethyl ionone,45,no_change
+Key,key,Musk ketone,28,Musk ketone,28,no_change
+IFRA_STD_001,ifra_std_001,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_002,ifra_std_002,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_003,ifra_std_003,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_004,ifra_std_004,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_005,ifra_std_005,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_006,ifra_std_006,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_007,ifra_std_007,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_008,ifra_std_008,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_009,ifra_std_009,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_010,ifra_std_010,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_011,ifra_std_011,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_012,ifra_std_012,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_013,ifra_std_013,Linalool,35,Linalool,35,no_change
+IFRA_STD_014,ifra_std_014,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_015,ifra_std_015,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_016,ifra_std_016,Linalool,35,Linalool,35,no_change
+IFRA_STD_017,ifra_std_017,Linalool,35,Linalool,35,no_change
+IFRA_STD_018,ifra_std_018,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_019,ifra_std_019,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_020,ifra_std_020,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_021,ifra_std_021,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_022,ifra_std_022,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_023,ifra_std_023,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_024,ifra_std_024,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_025,ifra_std_025,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_026,ifra_std_026,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_027,ifra_std_027,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_028,ifra_std_028,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_029,ifra_std_029,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_030,ifra_std_030,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_031,ifra_std_031,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_032,ifra_std_032,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_033,ifra_std_033,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_034,ifra_std_034,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_035,ifra_std_035,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_036,ifra_std_036,Linalool,35,Linalool,35,no_change
+IFRA_STD_037,ifra_std_037,Linalool,35,Linalool,35,no_change
+IFRA_STD_038,ifra_std_038,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_039,ifra_std_039,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_040,ifra_std_040,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_041,ifra_std_041,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_042,ifra_std_042,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_043,ifra_std_043,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_044,ifra_std_044,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_045,ifra_std_045,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_046,ifra_std_046,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_047,ifra_std_047,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_048,ifra_std_048,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_049,ifra_std_049,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_050,ifra_std_050,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_051,ifra_std_051,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_052,ifra_std_052,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_053,ifra_std_053,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_054,ifra_std_054,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_055,ifra_std_055,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_056,ifra_std_056,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_057,ifra_std_057,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_058,ifra_std_058,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_059,ifra_std_059,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_060,ifra_std_060,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_061,ifra_std_061,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_062,ifra_std_062,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_063,ifra_std_063,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_064,ifra_std_064,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_065,ifra_std_065,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_066,ifra_std_066,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_067,ifra_std_067,Linalool,35,Linalool,35,no_change
+IFRA_STD_068,ifra_std_068,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_069,ifra_std_069,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_070,ifra_std_070,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_071,ifra_std_071,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_072,ifra_std_072,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_073,ifra_std_073,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_074,ifra_std_074,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_075,ifra_std_075,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_076,ifra_std_076,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_077,ifra_std_077,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_078,ifra_std_078,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_079,ifra_std_079,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_080,ifra_std_080,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_081,ifra_std_081,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_082,ifra_std_082,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_083,ifra_std_083,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_084,ifra_std_084,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_085,ifra_std_085,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_086,ifra_std_086,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_087,ifra_std_087,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_088,ifra_std_088,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_089,ifra_std_089,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_090,ifra_std_090,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_091,ifra_std_091,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_092,ifra_std_092,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_093,ifra_std_093,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_094,ifra_std_094,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_095,ifra_std_095,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_096,ifra_std_096,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_097,ifra_std_097,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_098,ifra_std_098,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_099,ifra_std_099,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_100,ifra_std_100,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_101,ifra_std_101,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_102,ifra_std_102,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_103,ifra_std_103,Linalool,35,Linalool,35,no_change
+IFRA_STD_104,ifra_std_104,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_105,ifra_std_105,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_106,ifra_std_106,Linalool,35,Linalool,35,no_change
+IFRA_STD_107,ifra_std_107,Linalool,35,Linalool,35,no_change
+IFRA_STD_108,ifra_std_108,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_109,ifra_std_109,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_110,ifra_std_110,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_111,ifra_std_111,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_112,ifra_std_112,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_113,ifra_std_113,Linalool,35,Linalool,35,no_change
+IFRA_STD_114,ifra_std_114,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_115,ifra_std_115,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_116,ifra_std_116,Linalool,35,Linalool,35,no_change
+IFRA_STD_117,ifra_std_117,Linalool,35,Linalool,35,no_change
+IFRA_STD_118,ifra_std_118,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_119,ifra_std_119,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_120,ifra_std_120,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_121,ifra_std_121,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_122,ifra_std_122,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_123,ifra_std_123,Linalool,35,Linalool,35,no_change
+IFRA_STD_124,ifra_std_124,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_125,ifra_std_125,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_126,ifra_std_126,Linalool,35,Linalool,35,no_change
+IFRA_STD_127,ifra_std_127,Linalool,35,Linalool,35,no_change
+IFRA_STD_128,ifra_std_128,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_129,ifra_std_129,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_130,ifra_std_130,Linalool,35,Linalool,35,no_change
+IFRA_STD_131,ifra_std_131,Linalool,35,Linalool,35,no_change
+IFRA_STD_132,ifra_std_132,Linalool,35,Linalool,35,no_change
+IFRA_STD_133,ifra_std_133,Linalool,35,Linalool,35,no_change
+IFRA_STD_134,ifra_std_134,Linalool,35,Linalool,35,no_change
+IFRA_STD_135,ifra_std_135,Linalool,35,Linalool,35,no_change
+IFRA_STD_136,ifra_std_136,Linalool,40,Linalool,40,no_change
+IFRA_STD_137,ifra_std_137,Linalool,40,Linalool,40,no_change
+IFRA_STD_138,ifra_std_138,Linalool,35,Linalool,35,no_change
+IFRA_STD_139,ifra_std_139,Linalool,35,Linalool,35,no_change
+IFRA_STD_140,ifra_std_140,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_141,ifra_std_141,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_142,ifra_std_142,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_143,ifra_std_143,Linalool,35,Linalool,35,no_change
+IFRA_STD_144,ifra_std_144,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_145,ifra_std_145,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_146,ifra_std_146,Linalool,35,Linalool,35,no_change
+IFRA_STD_147,ifra_std_147,Linalool,35,Linalool,35,no_change
+IFRA_STD_148,ifra_std_148,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_149,ifra_std_149,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_150,ifra_std_150,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_151,ifra_std_151,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_152,ifra_std_152,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_153,ifra_std_153,Linalool,35,Linalool,35,no_change
+IFRA_STD_154,ifra_std_154,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_155,ifra_std_155,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_156,ifra_std_156,Linalool,35,Linalool,35,no_change
+IFRA_STD_157,ifra_std_157,Linalool,35,Linalool,35,no_change
+IFRA_STD_158,ifra_std_158,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_159,ifra_std_159,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_160,ifra_std_160,Linalool,35,Linalool,35,no_change
+IFRA_STD_161,ifra_std_161,Linalool,35,Linalool,35,no_change
+IFRA_STD_162,ifra_std_162,Linalool,35,Linalool,35,no_change
+IFRA_STD_163,ifra_std_163,Linalool,35,Linalool,35,no_change
+IFRA_STD_164,ifra_std_164,Linalool,35,Linalool,35,no_change
+IFRA_STD_165,ifra_std_165,Linalool,35,Linalool,35,no_change
+IFRA_STD_166,ifra_std_166,Linalool,35,Linalool,35,no_change
+IFRA_STD_167,ifra_std_167,Linalool,40,Linalool,40,no_change
+IFRA_STD_168,ifra_std_168,Linalool,35,Linalool,35,no_change
+IFRA_STD_169,ifra_std_169,Linalool,35,Linalool,35,no_change
+IFRA_STD_170,ifra_std_170,Linalool,35,Linalool,35,no_change
+IFRA_STD_171,ifra_std_171,Linalool,35,Linalool,35,no_change
+IFRA_STD_172,ifra_std_172,Linalool,35,Linalool,35,no_change
+IFRA_STD_174,ifra_std_174,Linalool,35,Linalool,35,no_change
+IFRA_STD_175,ifra_std_175,Linalool,35,Linalool,35,no_change
+IFRA_STD_176,ifra_std_176,Linalool,35,Linalool,35,no_change
+IFRA_STD_177,ifra_std_177,Linalool,35,Linalool,35,no_change
+IFRA_STD_178,ifra_std_178,Linalool,35,Linalool,35,no_change
+IFRA_STD_179,ifra_std_179,Linalool,35,Linalool,35,no_change
+IFRA_STD_180,ifra_std_180,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_181,ifra_std_181,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_182,ifra_std_182,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_183,ifra_std_183,Linalool,35,Linalool,35,no_change
+IFRA_STD_184,ifra_std_184,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_185,ifra_std_185,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_186,ifra_std_186,Linalool,35,Linalool,35,no_change
+IFRA_STD_187,ifra_std_187,Linalool,35,Linalool,35,no_change
+IFRA_STD_188,ifra_std_188,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_189,ifra_std_189,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_190,ifra_std_190,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_191,ifra_std_191,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_192,ifra_std_192,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_193,ifra_std_193,Linalool,35,Linalool,35,no_change
+IFRA_STD_194,ifra_std_194,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_195,ifra_std_195,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_197,ifra_std_197,Linalool,35,Linalool,35,no_change
+IFRA_STD_198,ifra_std_198,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_199,ifra_std_199,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_201,ifra_std_201,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_202,ifra_std_202,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_203,ifra_std_203,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_204,ifra_std_204,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_205,ifra_std_205,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_206,ifra_std_206,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_207,ifra_std_207,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_208,ifra_std_208,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_209,ifra_std_209,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_210,ifra_std_210,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_211,ifra_std_211,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_212,ifra_std_212,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_213,ifra_std_213,Linalool,35,Linalool,35,no_change
+IFRA_STD_214,ifra_std_214,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_215,ifra_std_215,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_216,ifra_std_216,Linalool,35,Linalool,35,no_change
+IFRA_STD_217,ifra_std_217,Linalool,35,Linalool,35,no_change
+IFRA_STD_218,ifra_std_218,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_219,ifra_std_219,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_220,ifra_std_220,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_221,ifra_std_221,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_222,ifra_std_222,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_223,ifra_std_223,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_224,ifra_std_224,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_225,ifra_std_225,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_226,ifra_std_226,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_227,ifra_std_227,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_228,ifra_std_228,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_229,ifra_std_229,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_231,ifra_std_231,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_232,ifra_std_232,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_233,ifra_std_233,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_234,ifra_std_234,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_235,ifra_std_235,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_236,ifra_std_236,Linalool,35,Linalool,35,no_change
+IFRA_STD_237,ifra_std_237,Linalool,35,Linalool,35,no_change
+IFRA_STD_238,ifra_std_238,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_239,ifra_std_239,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_240,ifra_std_240,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_241,ifra_std_241,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_242,ifra_std_242,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_243,ifra_std_243,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_244,ifra_std_244,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_245,ifra_std_245,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_246,ifra_std_246,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_247,ifra_std_247,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_248,ifra_std_248,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_249,ifra_std_249,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_250,ifra_std_250,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_251,ifra_std_251,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_252,ifra_std_252,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_253,ifra_std_253,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_254,ifra_std_254,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_255,ifra_std_255,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_256,ifra_std_256,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_257,ifra_std_257,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_258,ifra_std_258,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_259,ifra_std_259,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_260,ifra_std_260,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_261,ifra_std_261,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_262,ifra_std_262,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_263,ifra_std_263,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_264,ifra_std_264,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_265,ifra_std_265,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_266,ifra_std_266,Iso E Super,34,Iso E Super,34,no_change
+IFRA_STD_267,ifra_std_267,Linalool,35,Linalool,35,no_change

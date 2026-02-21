@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Candidates To Promote</title>
+    <style>table{border-collapse:collapse;width:100%}th,td{border:1px solid #ccc;padding:6px}</style>
+  </head>
+  <body>
+    <h2>Candidates To Promote</h2>
+    <p><a href="/admin">Back to DB admin</a></p>
+    <form method="post" action="/admin/candidates/act">
+      <table>
+        <thead><tr><th></th><th>Ingredient</th><th>Cleaned</th><th>New Matched</th><th>New Confidence</th><th>Promote Name</th></tr></thead>
+        <tbody>
+        {% for i,row in enumerate(rows) %}
+          <tr>
+            <td><input type="checkbox" name="idx" value="{{ i }}"/></td>
+            <td>{{ row.ingredient }}</td>
+            <td>{{ row.cleaned }}</td>
+            <td>{{ row.new_matched }}</td>
+            <td>{{ row.new_confidence }}</td>
+            <td><input name="promote_name_{{ i }}" value="{{ row.new_matched or row.cleaned }}"/></td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      <p>Set natural? <select name="is_natural"><option value="False">False</option><option value="True">True</option></select></p>
+      <p><button type="submit">Promote Selected</button></p>
+    </form>
+  </body>
+</html>

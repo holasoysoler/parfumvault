@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Perfume Formula Parser</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 24px; }
+      table { border-collapse: collapse; width: 100%; margin-top: 16px; }
+      th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+      th { background: #f3f3f3; }
+    </style>
+  </head>
+  <body>
+    <h2>Perfume Formula Parser</h2>
+    <form action="/upload" enctype="multipart/form-data" method="post">
+      <label>Upload .xlsx file (ingredient list):</label><br/>
+      <input type="file" name="file" accept=".xlsx" required />
+      <button type="submit">Upload & Analyze</button>
+    </form>
+
+    {% if error %}
+      <p style="color: red">{{ error }}</p>
+    {% endif %}
+
+    {% if results is not none %}
+      <h3>Results</h3>
+      <table>
+        <thead>
+          <tr><th>Ingredient</th><th>Status</th><th>Suggested Natural Substitutes</th></tr>
+        </thead>
+        <tbody>
+        {% for r in results %}
+          <tr>
+            <td>{{ r.ingredient }}</td>
+            <td>{{ r.status }}</td>
+            <td>
+              {% if r.substitutes and r.substitutes|length > 0 %}
+                {{ r.substitutes|join(', ') }}
+              {% else %}
+                —
+              {% endif %}
+            </td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    {% endif %}
+  </body>
+</html>

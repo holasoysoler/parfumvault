@@ -1,0 +1,74 @@
+file,ingredient,matched_name,confidence,status,substitutes,provenance,source
+Formulas\Meteorites - Guerlain.xlsx,Product Name,Oakmoss absolute,48,Natural,oakmoss substitutes;tree moss,,
+Formulas\Meteorites - Guerlain.xlsx,Methyl Dihydrojasmonate,Hedione,95,Non-natural,jasmine absolute;methyl jasmonate,,
+Formulas\Meteorites - Guerlain.xlsx,Iso E Super,Iso E Super,100,Non-natural,sandalwood oil;cedarwood oil,,
+Formulas\Meteorites - Guerlain.xlsx,Ethylene Brassylate,Methyl anthranilate,63,Non-natural,grape;fruit,,internal
+Formulas\Meteorites - Guerlain.xlsx,Dipropylene Glycol,Citronellol,55,Natural,rose oil;geranium oil,,
+Formulas\Meteorites - Guerlain.xlsx,Neo Heliopan AV,Hedione,54,Non-natural,jasmine absolute;methyl jasmonate,,
+Formulas\Meteorites - Guerlain.xlsx,Ethyl Linalool,Linalool,94,Natural,lavender oil;bergamot oil,,
+Formulas\Meteorites - Guerlain.xlsx,Helvetolide,Galaxolide,57,Non-natural,ambrette seed oil,,
+Formulas\Meteorites - Guerlain.xlsx,Globalide,Galaxolide,73,Non-natural,ambrette seed oil,,
+Formulas\Meteorites - Guerlain.xlsx,Triethyl Citrate,Citronellyl acetate,62,Non-natural,geranium oil;rose oil,,
+Formulas\Meteorites - Guerlain.xlsx,Methyl Ionone Alpha,Methyl ionone,96,Non-natural,orris butter;orris concrete,,
+Formulas\Meteorites - Guerlain.xlsx,Muscenone Delta,Synthetic musk,63,Non-natural,ambrette seed oil,,
+Formulas\Meteorites - Guerlain.xlsx,Phenylethyl Alcohol 50% DEP,Anisyl alcohol,66,Non-natural,anisic;floral,,internal
+Formulas\Meteorites - Guerlain.xlsx,Dihydroionone Beta,Dihydromyrcenol,54,Non-natural,fresh citrus;aldehydic,,internal
+Formulas\Meteorites - Guerlain.xlsx,Ionone Beta,Ionone,92,Non-natural,orris butter;orris concrete,,
+Formulas\Meteorites - Guerlain.xlsx,Benzyl Acetate,Benzyl acetate,100,Non-natural,benzyl alcohol;jasmine absolute,,
+Formulas\Meteorites - Guerlain.xlsx,Benzoic Aldehyde 10% DEP,Anisaldehyde,45,Non-natural,anise;licorice,,internal
+Formulas\Meteorites - Guerlain.xlsx,Linalyl Acetate,Linalyl acetate,100,Natural,bergamot oil;neroli oil,,
+Formulas\Meteorites - Guerlain.xlsx,Cis-3-Hexenyl Salicylate,Benzyl acetate,45,Non-natural,benzyl alcohol;jasmine absolute,,
+Formulas\Meteorites - Guerlain.xlsx,Helional,Hedione,66,Non-natural,jasmine absolute;methyl jasmonate,,
+Formulas\Meteorites - Guerlain.xlsx,Isoraldeine 70,Anisaldehyde,53,Non-natural,anise;licorice,,internal
+Formulas\Meteorites - Guerlain.xlsx,Mandarin Oil Green Italy,Oakmoss absolute,48,Natural,oakmoss substitutes;tree moss,,
+Formulas\Meteorites - Guerlain.xlsx,Isobornylcyclohexanol,Isoeugenol,45,Non-natural,orris butter;orris concrete,,
+Formulas\Meteorites - Guerlain.xlsx,Ethyl Vanillin,Ethyl vanillin,100,Non-natural,vanilla absolute;tonka bean,,
+Formulas\Meteorites - Guerlain.xlsx,Cyclamen Aldehyde,Anisaldehyde,55,Non-natural,anise;licorice,,internal
+Formulas\Meteorites - Guerlain.xlsx,Ambroxan,Ambroxan,100,Non-natural,sandalwood oil;ambrette seed oil,,
+Formulas\Meteorites - Guerlain.xlsx,Linalool,Linalool,100,Natural,lavender oil;bergamot oil,,
+Formulas\Meteorites - Guerlain.xlsx,Orivone,Ionone,61,Non-natural,orris butter;orris concrete,,
+Formulas\Meteorites - Guerlain.xlsx,Osyrol,Lilial,54,Non-natural,floral aldehyde,,internal
+Formulas\Meteorites - Guerlain.xlsx,Cis-3-Hexenyl Acetate 10% DPG,Benzyl acetate,66,Non-natural,benzyl alcohol;jasmine absolute,,
+Formulas\Meteorites - Guerlain.xlsx,Cis-3-Hexenyl Isobutyrate,Linalyl propionate,46,Non-natural,bergamot oil;lavender oil,,internal
+Formulas\Meteorites - Guerlain.xlsx,Sandranol,Sandalore,66,Non-natural,sandalwood oil;cedarwood oil,,
+Formulas\Meteorites - Guerlain.xlsx,Amarocit 10% DPG,Ambrette seed oil,43,Natural,ambrette seed oil,,
+Formulas\Meteorites - Guerlain.xlsx,BHT,Benzyl acetate,31,Non-natural,benzyl alcohol;jasmine absolute,,
+Formulas\Meteorites - Guerlain.xlsx,Heliotropin 10% DPG,Hedione,40,Non-natural,jasmine absolute;methyl jasmonate,,
+Formulas\Meteorites - Guerlain.xlsx,Neryl Acetate 10% DPG,Benzyl acetate,66,Non-natural,benzyl alcohol;jasmine absolute,,
+Formulas\Meteorites - Guerlain.xlsx,Benzyl Alcohol,Benzyl alcohol,100,Non-natural,benzyl acetate;jasmine absolute,,
+Formulas\Meteorites - Guerlain.xlsx,Geraniol Supra 10% DPG,Geraniol,94,Natural,rose oil;palmarosa oil,,
+Formulas\Meteorites - Guerlain.xlsx,Indole 10% DPG,Ionone,42,Non-natural,orris butter;orris concrete,,
+Formulas\Meteorites - Guerlain.xlsx,Pinene Beta,Limonene,52,Natural,orange oil;lemon oil,,
+Formulas\Meteorites - Guerlain.xlsx,Polysantol,Lilial,53,Non-natural,floral aldehyde,,internal
+Formulas\Meteorites - Guerlain.xlsx,Vanillin,Vanillin,100,Non-natural,vanilla absolute;tonka bean,,
+Formulas\Meteorites - Guerlain.xlsx,Vertofix Coeur,Vetiver oil,48,Natural,vetiver oil,,
+Formulas\Meteorites - Guerlain.xlsx,Orange Oil Brazil,Ambrette seed oil,47,Natural,ambrette seed oil,,
+Formulas\Meteorites - Guerlain.xlsx,Aldehyde C-14,Anisaldehyde,64,Non-natural,anise;licorice,,internal
+Formulas\Meteorites - Guerlain.xlsx,Dimethyl Anthranilate 10% DPG,Methyl anthranilate,80,Non-natural,grape;fruit,,internal
+Formulas\Meteorites - Guerlain.xlsx,"Nonadienol-2,6-Trans,Cis 10% DPG",Geraniol,59,Natural,rose oil;palmarosa oil,,
+Formulas\Meteorites - Guerlain.xlsx,Sandalore,Sandalore,100,Non-natural,sandalwood oil;cedarwood oil,,
+Formulas\Meteorites - Guerlain.xlsx,Orange Terpenes,Limonene,43,Natural,orange oil;lemon oil,,
+Formulas\Meteorites - Guerlain.xlsx,Triplal,Citral,61,Natural,lemongrass oil;litsea cubeba,,
+Formulas\Meteorites - Guerlain.xlsx,Agrumex,Ambroxan,40,Non-natural,sandalwood oil;ambrette seed oil,,
+Formulas\Meteorites - Guerlain.xlsx,Damascenone Beta,Synthetic musk,52,Non-natural,ambrette seed oil,,
+Formulas\Meteorites - Guerlain.xlsx,Eugenol 10% DPG,Eugenol,93,Non-natural,clove oil;cinnamon leaf oil,,
+Formulas\Meteorites - Guerlain.xlsx,Macrolide,Galaxolide,63,Non-natural,ambrette seed oil,,
+Formulas\Meteorites - Guerlain.xlsx,Manzanate 10% DPG,Benzyl acetate,43,Non-natural,benzyl alcohol;jasmine absolute,,
+Formulas\Meteorites - Guerlain.xlsx,p-Cresol Methyl Ether 10% DPG,Methyl ionone,63,Non-natural,orris butter;orris concrete,,
+Formulas\Meteorites - Guerlain.xlsx,Methyl Benzoate 10% DPG,Methyl ionone,63,Non-natural,orris butter;orris concrete,,
+Formulas\Meteorites - Guerlain.xlsx,Floralozone,Linalool,52,Natural,lavender oil;bergamot oil,,
+Formulas\Meteorites - Guerlain.xlsx,Citronellol 10% DPG,Citronellol,95,Natural,rose oil;geranium oil,,
+Formulas\Meteorites - Guerlain.xlsx,Ionone Alpha,Alpha-isomethyl ionone,96,Non-natural,orris butter;violet note,,internal
+Formulas\Meteorites - Guerlain.xlsx,Geranyl Acetate,Benzyl acetate,82,Non-natural,benzyl alcohol;jasmine absolute,,
+Formulas\Meteorites - Guerlain.xlsx,Liffarome,Limonene,47,Natural,orange oil;lemon oil,,
+Formulas\Meteorites - Guerlain.xlsx,Terpineol Gamma,Lactones (gamma),64,Non-natural,tonka bean;coconut notes,,
+Formulas\Meteorites - Guerlain.xlsx,Violet Leaf Abs Egypt,Ambrette seed oil,47,Natural,ambrette seed oil,,
+Formulas\Meteorites - Guerlain.xlsx,Anethole,Nerol,61,Natural,neroli;palmarosa oil,,
+Formulas\Meteorites - Guerlain.xlsx,Anisic Aldehyde,Anisaldehyde,59,Non-natural,anise;licorice,,internal
+Formulas\Meteorites - Guerlain.xlsx,Ambrinol S,Ambrette seed oil,59,Natural,ambrette seed oil,,
+Formulas\Meteorites - Guerlain.xlsx,Benzyl Benzoate,Benzyl acetate,83,Non-natural,benzyl alcohol;jasmine absolute,,
+Formulas\Meteorites - Guerlain.xlsx,p-Cymene,Limonene,50,Natural,orange oil;lemon oil,,
+Formulas\Meteorites - Guerlain.xlsx,Citral 95,Citral,92,Natural,lemongrass oil;litsea cubeba,,
+Formulas\Meteorites - Guerlain.xlsx,Pinene Alpha,Limonene,60,Natural,orange oil;lemon oil,,
+Formulas\Meteorites - Guerlain.xlsx,Zenolide,Galaxolide,55,Non-natural,ambrette seed oil,,
+Formulas\Meteorites - Guerlain.xlsx,Total,Citral,54,Natural,lemongrass oil;litsea cubeba,,

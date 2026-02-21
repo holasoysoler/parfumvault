@@ -1,0 +1,56 @@
+file,ingredient,matched_name,confidence,status,substitutes,provenance,source
+Formulas\Bee - Zoologist Perfumes.xlsx,Product Name,Oakmoss absolute,48,Natural,oakmoss substitutes;tree moss,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Polysantol,Lilial,53,Non-natural,floral aldehyde,,internal
+Formulas\Bee - Zoologist Perfumes.xlsx,Isomuscone,Synthetic musk,82,Non-natural,ambrette seed oil,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Cedarwood Oil Texas,Cedarwood oil,96,Natural,cedarwood oil,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Heliotropin 50% ,Hedione,47,Non-natural,jasmine absolute;methyl jasmonate,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Velvione,Hedione,66,Non-natural,jasmine absolute;methyl jasmonate,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Benzoin Siam Resin,Benzyl acetate,47,Non-natural,benzyl alcohol;jasmine absolute,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Mimosa Absolute 50% DEP,Oakmoss absolute,66,Natural,oakmoss substitutes;tree moss,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Coumarin,Coumarin,100,Non-natural,tonka bean;lavender absolute,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Ethyl Vanillin,Ethyl vanillin,100,Non-natural,vanilla absolute;tonka bean,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Sweet Orange Oil Brazil,Ambrette seed oil,55,Natural,ambrette seed oil,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Furaneol 15%,Geraniol,52,Natural,rose oil;palmarosa oil,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Linalool,Linalool,100,Natural,lavender oil;bergamot oil,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Okoumal,Coumarin,53,Non-natural,tonka bean;lavender absolute,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Ethyl Maltol,Ethyl vanillin,69,Non-natural,vanilla absolute;tonka bean,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Diethyl Phthalate,Benzyl acetate,60,Non-natural,benzyl alcohol;jasmine absolute,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Methyl Anthranilate,Methyl anthranilate,100,Non-natural,grape;fruit,,internal
+Formulas\Bee - Zoologist Perfumes.xlsx,Labdanum Absolute 50% DEP,Oakmoss absolute,66,Natural,oakmoss substitutes;tree moss,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Linalyl Acetate,Linalyl acetate,100,Natural,bergamot oil;neroli oil,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Lavandin Grosso Oil,Geraniol,51,Natural,rose oil;palmarosa oil,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Acetyl Methyl Carbinol,Methyl ionone,63,Non-natural,orris butter;orris concrete,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Styralyl Acetate,Linalyl acetate,81,Natural,bergamot oil;neroli oil,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Beeswax Absolute,Oakmoss absolute,66,Natural,oakmoss substitutes;tree moss,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Vanillin 10% DPG,Vanillin,94,Non-natural,vanilla absolute;tonka bean,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Eucalyptus Oil,Patchouli oil,51,Natural,patchouli oil,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Camphor,Cashmeran,50,Non-natural,cedarwood oil;civet-like note,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Phenylacetic Acid,Benzyl acetate,45,Non-natural,benzyl alcohol;jasmine absolute,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Geranyl Acetate 10% DPG,Benzyl acetate,66,Non-natural,benzyl alcohol;jasmine absolute,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Geraniol Supra 10% DPG,Geraniol,94,Natural,rose oil;palmarosa oil,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Ginger Oil,Nerol,66,Natural,neroli;palmarosa oil,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Ethyl Phenylacetate,Ethyl vanillin,52,Non-natural,vanilla absolute;tonka bean,,
+Formulas\Bee - Zoologist Perfumes.xlsx,2-Methyl-2-Pentenoic Acid,Methyl ionone,63,Non-natural,orris butter;orris concrete,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Dimethyl Anthranilate 10% DPG,Methyl anthranilate,80,Non-natural,grape;fruit,,internal
+Formulas\Bee - Zoologist Perfumes.xlsx,Caraway Oil 10% DEP,Cedarwood oil,58,Natural,cedarwood oil,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Ethyl Acetate,Benzyl acetate,81,Non-natural,benzyl alcohol;jasmine absolute,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Phenethyl Alcohol 10% DPG,Anisyl alcohol,66,Non-natural,anisic;floral,,internal
+Formulas\Bee - Zoologist Perfumes.xlsx,Borneol Crystals,Cinnamyl alcohol,43,Non-natural,cinnamon;floral,,internal
+Formulas\Bee - Zoologist Perfumes.xlsx,Dipropylene Glycol,Citronellol,55,Natural,rose oil;geranium oil,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Propylene Glycol,Linalyl propionate,58,Non-natural,bergamot oil;lavender oil,,internal
+Formulas\Bee - Zoologist Perfumes.xlsx,Hexanol C-06 10% DPG,Geraniol,44,Natural,rose oil;palmarosa oil,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Benzaldehyde 50% DPG,Anisaldehyde,58,Non-natural,anise;licorice,,internal
+Formulas\Bee - Zoologist Perfumes.xlsx,Hexyl Isobutyrate 10% DPG,Linalool,42,Natural,lavender oil;bergamot oil,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Aldehyde C-06 10% DPG,Anisaldehyde,50,Non-natural,anise;licorice,,internal
+Formulas\Bee - Zoologist Perfumes.xlsx,Evernyl,Eugenol,57,Non-natural,clove oil;cinnamon leaf oil,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Cis-3-Hexenol 10% DPG,Isoeugenol,46,Non-natural,orris butter;orris concrete,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Alpha Terpineol,Alpha-isomethyl ionone,59,Non-natural,orris butter;violet note,,internal
+Formulas\Bee - Zoologist Perfumes.xlsx,Octyl Acetate 10% DPG,Benzyl acetate,66,Non-natural,benzyl alcohol;jasmine absolute,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Benzyl Benzoate,Benzyl acetate,83,Non-natural,benzyl alcohol;jasmine absolute,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Linalool Oxide,Linalool,94,Natural,lavender oil;bergamot oil,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Myrcene,Dihydromyrcenol,70,Non-natural,fresh citrus;aldehydic,,internal
+Formulas\Bee - Zoologist Perfumes.xlsx,Octenol-3,Dihydromyrcenol,52,Non-natural,fresh citrus;aldehydic,,internal
+Formulas\Bee - Zoologist Perfumes.xlsx,Alpha Pinene,Limonene,60,Natural,orange oil;lemon oil,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Beta Pinene,Limonene,52,Natural,orange oil;lemon oil,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Zingerone,Ionone,66,Non-natural,orris butter;orris concrete,,
+Formulas\Bee - Zoologist Perfumes.xlsx,Total,Citral,54,Natural,lemongrass oil;litsea cubeba,,

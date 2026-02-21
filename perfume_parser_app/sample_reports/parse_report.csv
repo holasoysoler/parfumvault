@@ -1,0 +1,15 @@
+ingredient,matched_name,confidence,status,substitutes,provenance,source
+Linalool,Linalool,100,Natural,lavender oil;bergamot oil,,
+Iso E Super,Iso E Super,100,Non-natural,sandalwood oil;cedarwood oil,,
+Dihydromyrcenol,Dihydromyrcenol,100,Non-natural,fresh citrus;aldehydic,,internal
+Linolool (typo),Linalool,66,Natural,lavender oil;bergamot oil,,
+Vanillin,Vanillin,100,Non-natural,vanilla absolute;tonka bean,,
+Linalyl propionate,Linalyl propionate,100,Non-natural,bergamot oil;lavender oil,,internal
+Cashmeran,Cashmeran,100,Non-natural,cedarwood oil;civet-like note,,
+Lilial,Lilial,100,Non-natural,floral aldehyde,,internal
+Galaxolide,Galaxolide,100,Non-natural,ambrette seed oil,,
+Citral (natural),Citral,92,Natural,lemongrass oil;litsea cubeba,,
+HICC,Hydroxyisohexyl 3-cyclohexene carboxaldehyde,95,Non-natural,HICC;floral aldehyde,,internal
+UnknownAromaX,Cinnamal,47,Non-natural,cinnamon oil;cinnamaldehyde,,internal
+Isoamyl acetate,Isoamyl acetate,100,Non-natural,banana oil;pear note,,
+Methyl ionone,Methyl ionone,100,Non-natural,orris butter;orris concrete,,

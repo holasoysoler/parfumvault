@@ -1,0 +1,29 @@
+file,ingredient,matched_name,confidence,status,substitutes,provenance,source
+Formulas\Jasmin Absolute Type.xlsx,Benzyl Acetate,Benzyl acetate,100,Non-natural,benzyl alcohol;jasmine absolute,,
+Formulas\Jasmin Absolute Type.xlsx,Benzyl Salicylate,Benzyl acetate,77,Non-natural,benzyl alcohol;jasmine absolute,,
+Formulas\Jasmin Absolute Type.xlsx,Jasmonal H,Hedione,54,Non-natural,jasmine absolute;methyl jasmonate,,
+Formulas\Jasmin Absolute Type.xlsx,Ethyl Acetyl acetate,Linalyl acetate,68,Natural,bergamot oil;neroli oil,,
+Formulas\Jasmin Absolute Type.xlsx,Indolene,Ionone,71,Non-natural,orris butter;orris concrete,,
+Formulas\Jasmin Absolute Type.xlsx,Gurjum oil rectified,Ambrette seed oil,54,Natural,ambrette seed oil,,
+Formulas\Jasmin Absolute Type.xlsx,Benzyl propionate,Linalyl propionate,80,Non-natural,bergamot oil;lavender oil,,internal
+Formulas\Jasmin Absolute Type.xlsx,Clary Sage Absolute,Oakmoss absolute,66,Natural,oakmoss substitutes;tree moss,,
+Formulas\Jasmin Absolute Type.xlsx,Veltol Plus,Vetiver oil,45,Natural,vetiver oil,,
+Formulas\Jasmin Absolute Type.xlsx,Guaiyl Acetate,Isoamyl acetate,75,Non-natural,banana oil;pear note,,
+Formulas\Jasmin Absolute Type.xlsx,Sandalwood oil,Sandalwood oil,100,Natural,sandalwood oil (natural),,
+Formulas\Jasmin Absolute Type.xlsx,Ylang Ylang oil,Sandalwood oil,52,Natural,sandalwood oil (natural),,
+Formulas\Jasmin Absolute Type.xlsx,Iris Resinoid,Ambrette seed oil,46,Natural,ambrette seed oil,,
+Formulas\Jasmin Absolute Type.xlsx,Indole,Ionone,66,Non-natural,orris butter;orris concrete,,
+Formulas\Jasmin Absolute Type.xlsx,DEP,Hedione,40,Non-natural,jasmine absolute;methyl jasmonate,,
+Formulas\Jasmin Absolute Type.xlsx,Isubutylquinoleine,Linalyl butyrate,47,Non-natural,fruity floral,,internal
+Formulas\Jasmin Absolute Type.xlsx,DMBC Acetate,Benzyl acetate,73,Non-natural,benzyl alcohol;jasmine absolute,,
+Formulas\Jasmin Absolute Type.xlsx,Dihydrojasmone,Hedione,75,Non-natural,jasmine absolute;methyl jasmonate,,
+Formulas\Jasmin Absolute Type.xlsx,Benzoin Resinoid,Benzyl acetate,50,Non-natural,benzyl alcohol;jasmine absolute,,
+Formulas\Jasmin Absolute Type.xlsx,Cyclamen Aldehyde,Anisaldehyde,55,Non-natural,anise;licorice,,internal
+Formulas\Jasmin Absolute Type.xlsx,Aurantiol,Geraniol,70,Natural,rose oil;palmarosa oil,,
+Formulas\Jasmin Absolute Type.xlsx,Geranyl Butyrate,Linalyl butyrate,75,Non-natural,fruity floral,,internal
+Formulas\Jasmin Absolute Type.xlsx,Linalool,Linalool,100,Natural,lavender oil;bergamot oil,,
+Formulas\Jasmin Absolute Type.xlsx,Phenylacetic Aldehyde,Anisaldehyde,48,Non-natural,anise;licorice,,internal
+Formulas\Jasmin Absolute Type.xlsx,C 9 Aldehyde,Anisaldehyde,66,Non-natural,anise;licorice,,internal
+Formulas\Jasmin Absolute Type.xlsx,C 8 Aldehyde,Anisaldehyde,66,Non-natural,anise;licorice,,internal
+Formulas\Jasmin Absolute Type.xlsx,C 14 Aldehyde,Anisaldehyde,64,Non-natural,anise;licorice,,internal
+Formulas\Jasmin Absolute Type.xlsx,TOTAL,Citral,54,Natural,lemongrass oil;litsea cubeba,,

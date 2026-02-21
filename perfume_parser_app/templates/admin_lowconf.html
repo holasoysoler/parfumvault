@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Low-confidence Hits</title>
+    <style>table{border-collapse:collapse;width:100%}th,td{border:1px solid #ccc;padding:6px}</style>
+  </head>
+  <body>
+    <h2>Low-confidence Matches</h2>
+    <p><a href="/admin">Back to DB admin</a></p>
+    <form method="post" action="/admin/bulk_promote">
+      <table>
+        <thead><tr><th></th><th>File</th><th>Ingredient</th><th>Matched</th><th>Confidence</th><th>Promote as</th></tr></thead>
+        <tbody>
+        {% for i,row in enumerate(rows) %}
+          <tr>
+            <td><input type="checkbox" name="idx" value="{{ i }}"/></td>
+            <td>{{ row.file }}</td>
+            <td>{{ row.ingredient }}</td>
+            <td>{{ row.matched_name }}</td>
+            <td>{{ row.confidence }}</td>
+            <td><input name="promote_name_{{ i }}" value="{{ row.matched_name if row.matched_name else row.ingredient }}"/></td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      <p>Set natural? <select name="is_natural"><option value="False">False</option><option value="True">True</option></select></p>
+      <p><button type="submit">Promote Selected to DB</button></p>
+    </form>
+  </body>
+</html>

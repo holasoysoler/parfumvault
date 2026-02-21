@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Edit Ingredient</title>
+  </head>
+  <body>
+    <h2>{{ 'New Entry' if idx=='new' else 'Edit Entry #' + idx }}</h2>
+    <form method="post" action="/admin/save">
+      <input type="hidden" name="idx" value="{{ idx }}" />
+      <p>Name: <input name="name" value="{{ row.name if row else '' }}"/></p>
+      <p>Is natural: <input name="is_natural" value="{{ row.is_natural if row else 'False' }}"/></p>
+      <p>Substitutes (semicolon): <input name="substitutes" value="{{ row.substitutes if row else '' }}" style="width:60%"/></p>
+      <p>Synonyms (semicolon): <input name="synonyms" value="{{ row.synonyms if row else '' }}" style="width:60%"/></p>
+      <p>Provenance: <input name="provenance" value="{{ row.provenance if row else 'manual' }}"/></p>
+      <p>Source: <input name="source" value="{{ row.source if row else 'user' }}"/></p>
+      <p><button type="submit">Save</button> <a href="/admin">Cancel</a></p>
+    </form>
+  </body>
+</html>
